@@ -82,12 +82,15 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 - **Dış ilişkiler**
 
+- ... 
+
 ### Akslar
 
 - Siyasa yapımı
 - Şeffaflık / Yolsuzluk
 - Ayrımcılık
 - Tekelcilik
+- ...
 
 ### Veri Kaynakları
 
