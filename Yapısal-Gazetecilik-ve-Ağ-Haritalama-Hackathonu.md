@@ -2,6 +2,21 @@
 
 **Muhtemel mekanlar:**: İskele47 || Tak || SALT Galata, İstanbul
 
+## Hackathon Programı
+
+- **Birinci Gün**
+ - 10:00 - 11:00 Giriş
+    - Ağ haritalama nedir, nasıl kullanılır?
+    - Yapısal gazetecilik nedir?
+ - 11:00 - 12:00 Temalar/mentorler
+ - 12:00 - 12:30 Gruplaşma
+ - 14:00 - 19:00 Çalışma / Danışma
+
+- **İkinci gün**
+ - 10:00 - 11:00 Çalışmalar hakkkında geri bildirim
+ - 11:00 - 16:00 Çalışmaların toparlanması 
+ - 17:00 - 19:00 Çalışmaların sunumları
+ 
 ### Muhtemel Alanlar ve Mentörler
 
 - **Ekoloji / Kent Hakkı**
@@ -84,21 +99,6 @@
  - APIler
  - Web scraper
  - Excel/Spreadsheet import
- 
-### Hackathon Programı
-
-- **Birinci Gün**
- - 10:00 - 11:00 Giriş
-    - Ağ haritalama nedir, nasıl kullanılır?
-    - Yapısal gazetecilik nedir?
- - 11:00 - 12:00 Temalar/mentorler
- - 12:00 - 12:30 Gruplaşma
- - 14:00 - 19:00 Çalışma / Danışma
-
-- **İkinci gün**
- - 10:00 - 11:00 Çalışmalar hakkkında geri bildirim
- - 11:00 - 16:00 Çalışmaların toparlanması 
- - 17:00 - 19:00 Çalışmaların sunumları
    
 ### Çalışma çıktılarının muhtemel formatları
 - Wordpress Plugin
