@@ -20,8 +20,9 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 - **Birinci gün**
  - 10:00 - 11:00 Giriş
-    - Ağ haritalama nedir, nasıl kullanılır?
     - Yapısal gazetecilik nedir?
+    - Ağ haritalama nedir, nasıl kullanılır?
+    - Ağ haritaları nasıl okunur?
  - 11:00 - 12:00 Temalar ve mentörler
  - 12:00 - 12:30 Gruplar oluşturma
  - 14:00 - 19:00 Çalışma / Danışma
