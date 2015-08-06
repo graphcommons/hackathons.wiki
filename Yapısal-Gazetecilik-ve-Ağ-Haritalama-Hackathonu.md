@@ -1,12 +1,16 @@
-_Yapısal Gazetecilik ve Ağ Haritalama Hackathonu_ çeşitli sivil toplum alanlarındaki verilerin (önemli aktörlerin ve aralarındaki kritik ilişkilerin) modellenmesini ve bilgisayar programları ile derlenerek ilişki haritalarının çıkarılmasını amaçlar.
+Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar genellikle düz yazı olarak üretiliyor, yayınlandıktan kısa bir süre sonra değerleri oldukça azalabiliyor ve tekrar tekrar kullanımı mümkün olamıyor. 
 
-Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve analizi konusunda bilgi ve becerilerini geliştirirken diğer yanda tekrar tekrar kullanılabilir araçlar üretecekler.
+Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcut, bu veriler yapısallaştırılarak yeniden kullanılabilir veri parçacıklarına dönüştürülebilir. Bunu yapabilmenin bir yolu ise “ilişki haritalandırma” ya da "ağ haritalama" olabilir. 
 
-*Ağ Modelleme* – Mentrölerin uzmanlık alanları ile katılımcıların teknik bilgileri alan ile ilgili verilerin modellenmesi aşamasında kesişecek. Bu aşamada alandaki önemli aktörler ve aralarındaki kritik ilişkiler belirlenecek. Sorualcak sorular ve aranan cevaplar belirlenecek.
+*Yapısal Gazetecilik ve Ağ Haritalama Hackathonu* gazetecilik ve sivil toplum alanında çeşitli konulara dair verilerin modellenmesini ve bilgisayar programları ile çeşitli kaynaklardan derlenerek ilişki haritalarının çıkarılmasını amaçlar. Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve analizi konusunda bilgi ve becerilerini geliştirirken diğer yanda mentörlerin de desteğiyle tekrar tekrar kullanılabilir araçlar üretecekler.
 
-*Araç Geliştirme* – Mentörlerin bilgileri ışığında modeller çıkartıldıktan sonra, katılımcıların teknik becerisiyle bu modeller doğrultusunda verilerin programatik olarak derleneceği araçlar geliştirilecek. _Veri derleme araçları_ modele göre özelleştirilebilecek. Araçların ilk çalışan prototipleri aynı gün içerisinde geliştirilecek. Beta versiyonu neler içermeli, ve versiyon 1 ve 1.2 neler içermeli tartışılacak.
+Çalışma şu aşamalarda olacak: 
 
-*Haritalama* – *Veri derleme araçları*'nın oluşturacağı yapısal veriler Graph Commons platformuna aktarılarak interaktif ağ haritaları yaratılacak.
+**Ağ Modelleme** – Mentörlerin uzmanlık alanları ile katılımcıların teknik bilgileri ilgili verilerin modellenmesi aşamasında kesişecek. Kağıt kalemle beyin fırtınası şeklinde yapılacak bu aşamada alandaki önemli aktörler ve aralarındaki kritik ilişkiler belirlenecek. Aciliyet gerektiren sorular ve aranan cevaplar belirlenecek.
+
+**Araç Geliştirme** – Çıkartılan modeller doğrultusunda katılımcılar verilerin programatik olarak derleneceği araçlar geliştirilecek. _Veri derleme araçları_ modele göre özelleştirilebilecek. Araçların ilk çalışan prototipleri aynı gün içerisinde geliştirilecek. Beta versiyonu neler içermeli daha gelişkin versiyonlarde neler yapılabilir tartışılacak.
+
+**Haritalama** – *Veri derleme araçları*'nın derleyip çıkaracağı yapısal veriler Graph Commons platformuna aktarılarak interaktif ağ haritaları yaratılacak.
 
 **Muhtemel tarih:** Ağustos 29-30, 2015
 
