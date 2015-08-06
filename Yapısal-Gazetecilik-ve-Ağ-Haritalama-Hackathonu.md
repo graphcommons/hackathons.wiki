@@ -1,10 +1,10 @@
-<img style="width: 240px; float:right;" src="http://blog.graphcommons.com/wp-content/uploads/2014/12/graphcommons-collaborative-mapping.png">
+<img style="float:right; width: 200px" src="http://blog.graphcommons.com/wp-content/uploads/2014/12/graphcommons-collaborative-mapping.png">
 
 Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar genellikle düz yazı olarak üretiliyor, yayınlandıktan kısa bir süre sonra değerleri oldukça azalabiliyor ve tekrar tekrar kullanımı mümkün olamıyor.
 
-Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcut, bu veriler yapısallaştırılarak yeniden kullanılabilir veri parçacıklarına dönüştürülebilir. Bunu yapabilmenin bir yolu ise “ilişki haritalandırma” ya da "ağ haritalama".
+Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcut, bu veriler yapısallaştırılarak yeniden kullanılabilir veri parçacıklarına dönüştürülebilir. Bunu yapabilmenin bir yolu ise “ilişki haritalama” ya da "ağ haritalama".
 
-*Yapısal Gazetecilik ve Ağ Haritalama Hackathonu* gazetecilik ve sivil toplum alanında çeşitli konulara dair verilerin modellenmesini ve bilgisayar programları ile çeşitli kaynaklardan derlenerek ilişki haritalarının çıkarılmasını amaçlar. "Eli kod tutan" kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve analizi konusunda bilgi ve becerilerini geliştirirken diğer yanda mentörlerin de desteğiyle tekrar tekrar kullanılabilir araçlar üretecekler.
+*Yapısal Gazetecilik ve Ağ Haritalama Hackathonu* gazetecilik ve sivil toplum alanında çeşitli konulara dair verilerin modellenmesini ve bilgisayar programları ile çeşitli kaynaklardan derlenerek ilişki haritalarının çıkarılmasını amaçlar. "Eli kod tutan" kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve analizi konusunda bilgi ve becerilerini geliştirirken diğer yanda alanında uzman mentörlerin desteğiyle tekrar tekrar kullanılabilir araçlar üretecekler.
 
 Çalışma üç aşamada gerçekleşecek:
 
@@ -12,7 +12,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 **2. Araç Geliştirme** – Çıkartılan modeller doğrultusunda katılımcılar verileri programatik olarak derleyen araçlar geliştirecek. _Veri derleme araçları_ modele göre özelleştirilebilecek. Katılımcılar ilgilerine göre **[yayın platformları](https://github.com/graphcommons/hackathons/wiki/Yap%C4%B1sal-Gazetecilik-ve-A%C4%9F-Haritalama-Hackathonu#yay%C4%B1n-platformlar%C4%B1ndan-veri-%C3%A7%C4%B1karma)** ya da **[veri kaynakları](https://github.com/graphcommons/hackathons/wiki/Yap%C4%B1sal-Gazetecilik-ve-A%C4%9F-Haritalama-Hackathonu#veri-kaynaklar%C4%B1)**ndan veri çıkartan araçlar geliştirecekler. Araçların ilk çalışan prototipleri aynı gün içerisinde geliştirilecek. Ayrıca bir sonraki beta versiyonu neler içermeli, daha gelişkin versiyonlarda neler yapılabilir tartışılacak.
 
-**3. Haritalama** – *Veri derleme araçları* ile derlenen veriler [Graph Commons](https://graphcommons.com) platformuna aktarılarak interaktif ağ haritaları yaratılacak. Yapılan haritalar okumaya / analize tabi tutulacak ve platform üzerinde yayınlanacak.
+**3. Haritalama** – *Veri derleme araçları* ile derlenen veriler **[Graph Commons](https://graphcommons.com)** platformuna aktarılarak interaktif ağ haritaları yaratılacak. Yapılan haritalar okumaya / analize tabi tutulacak ve platform üzerinde yayınlanacak.
 
 **Muhtemel tarih:** Ağustos 29-30, 2015
 
