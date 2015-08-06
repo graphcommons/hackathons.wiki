@@ -38,8 +38,8 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
     - Araç geliştirme
 
 **İkinci Gün**
-- 10:00 - 11:00 Çalışmalar hakkkında geri bildirim
-- 11:00 - 16:00 Çalışma (yemek mekanda)
+- 10:00 - 11:00 Prototiplerin gözden geçirilmesi ve geribildirim
+- 11:00 - 16:00 İyileştirme Çalışmaları (yemek mekanda)
 - 17:00 - 19:00 Sunumlar
 
 ## Muhtemel Alanlar ve Mentörler
