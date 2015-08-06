@@ -1,5 +1,3 @@
-# Yapısal Gazetecilik ve Ağ Haritalama Hackathon
-
 Ağustos 29-30, 2015
 İskele47, Tak, ya da SALT Galata
 
