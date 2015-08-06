@@ -1,6 +1,6 @@
 Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar genellikle düz yazı olarak üretiliyor, yayınlandıktan kısa bir süre sonra değerleri oldukça azalabiliyor ve tekrar tekrar kullanımı mümkün olamıyor. 
 
-Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcut, bu veriler yapısallaştırılarak yeniden kullanılabilir veri parçacıklarına dönüştürülebilir. Bunu yapabilmenin bir yolu ise “ilişki haritalandırma” ya da "ağ haritalama" olabilir. 
+Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcut, bu veriler yapısallaştırılarak yeniden kullanılabilir veri parçacıklarına dönüştürülebilir. Bunu yapabilmenin bir yolu ise “ilişki haritalandırma” ya da "ağ haritalama". 
 
 *Yapısal Gazetecilik ve Ağ Haritalama Hackathonu* gazetecilik ve sivil toplum alanında çeşitli konulara dair verilerin modellenmesini ve bilgisayar programları ile çeşitli kaynaklardan derlenerek ilişki haritalarının çıkarılmasını amaçlar. Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve analizi konusunda bilgi ve becerilerini geliştirirken diğer yanda mentörlerin de desteğiyle tekrar tekrar kullanılabilir araçlar üretecekler.
 
