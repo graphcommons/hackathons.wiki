@@ -10,7 +10,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 **2. Araç Geliştirme** – Çıkartılan modeller doğrultusunda katılımcılar verilerin programatik olarak derleneceği araçlar geliştirecek. _Veri derleme araçları_ modele göre özelleştirilebilecek. Katılımcılar ilgilerine göre ya i) [yayın platformları](https://github.com/graphcommons/hackathons/wiki/Yap%C4%B1sal-Gazetecilik-ve-A%C4%9F-Haritalama-Hackathonu#yay%C4%B1n-platformlar%C4%B1ndan-veri-%C3%A7%C4%B1karma)ndan ya da ii) [veri kaynakları](https://github.com/graphcommons/hackathons/wiki/Yap%C4%B1sal-Gazetecilik-ve-A%C4%9F-Haritalama-Hackathonu#veri-kaynaklar%C4%B1)ndan veri derleme araçları geliştirecekler. Araçların ilk çalışan prototipleri aynı gün içerisinde geliştirilecek. Beta versiyonu neler içermeli daha gelişkin versiyonlarda neler yapılabilir tartışılacak.
 
-**3. Haritalama** – *Veri derleme araçları*'nın derleyip çıkaracağı yapısal veriler Graph Commons platformuna aktarılarak interaktif ağ haritaları yaratılacak. Yapılan haritalar okumaya ve analize tabi tutulacak.
+**3. Haritalama** – *Veri derleme araçları*'nın derleyip çıkaracağı yapısal veriler [Graph Commons](https://graphcommons.com) platformuna aktarılarak interaktif ağ haritaları yaratılacak. Yapılan haritalar okumaya / analize tabi tutulacak ve platform üzerinde yayınlanacak.
 
 **Muhtemel tarih:** Ağustos 29-30, 2015
 
