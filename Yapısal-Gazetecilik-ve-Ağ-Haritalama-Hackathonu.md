@@ -34,7 +34,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
  - 11:00 - 16:00 Çalışmaların toparlanması
  - 17:00 - 19:00 Çalışmaların sunumları
 
-### Muhtemel Alanlar ve Mentörler
+## Muhtemel Alanlar ve Mentörler
 
 - **Ekoloji / Kent Hakkı**
     - Elif İnce
@@ -84,7 +84,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 - ...
 
-### Akslar
+## Akslar
 
 - Siyasa yapımı
 - Şeffaflık / Yolsuzluk
@@ -92,7 +92,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 - Tekelcilik
 - ...
 
-### Veri Kaynakları
+## Veri Kaynakları
 
 Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTML tablo, wiki sayfası vb), ya da tam yapısal (API, veritabanı vb) olabilir. Düz metinler ve yarı yapısal kaynaklar scrape edilebilir, APIler ve açık veritabanları programatik olarak sorgulanabilir ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir.
 
@@ -124,7 +124,7 @@ Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTM
     - http://www.nytimes.com/pages/topics/
     - https://sunlightfoundation.com/api/
 
-### Yayın platformlarından veri çıkarma
+## Yayın platformlarından veri çıkarma
 Yaygın kullanılan yayın platformlarından yapısal veri çıkarma araçları.
 
 - [Wordpress Plugin Development](https://codex.wordpress.org/Writing_a_Plugin)
@@ -132,12 +132,12 @@ Yaygın kullanılan yayın platformlarından yapısal veri çıkarma araçları.
 - [Twitter API](https://dev.twitter.com/overview/documentation)
 - [Facebook Social Graph API](https://developers.facebook.com/docs/graph-api)
 
-### Çalışma çıktılarının muhtemel formatları
+## Çalışma çıktılarının muhtemel formatları
 - Wordpress Pluginler
 - Canonical Scrape Uygulamaları
 - Kütüphaneler
 
-### İletişim
+## İletişim
   - https://github.com/graphcommons/hackathons
   - https://graphcommons.com
   - Graph Commons Slack grubu
