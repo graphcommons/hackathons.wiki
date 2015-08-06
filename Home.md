@@ -1,0 +1,109 @@
+# Yapısal Gazetecilik ve Ağ Haritalama Hackathon
+
+Ağustos 29-30, 2015
+İskele47, Tak, ya da SALT Galata
+
+### Alanlar
+- **Ekoloji / Kent Hakkı**
+    - Elif İnce, Yaşar Adanalı
+    
+- **İnternet ve İfade Özgürlüğü**
+    - Altbil, ahmet sabanci, Jiyan
+
+- **Meclis diplomasisi**
+    -
+
+- **Kadına şiddet**
+    - İdil Elveriş
+
+- **LGBTİ**
+    - Çiçek Tahaoğlu
+
+- **İş Cinayetleri**
+    - Aslı Odman
+
+- **Engelli hakları**
+    - Nilay bianet
+
+- **Ekonomi Tekelcilik ve Yolsuzluk**
+    - Mustafa Sönmez
+
+- **Medya sahipliği**
+    - Murat İnceoglu
+    - Gökhan Biçici, dokuz8
+
+- **Göçmen sorunları**
+
+- **Azzınlıklar**
+
+- **Polis siddeti**
+
+- **Sağlık**
+
+- **Eğitim**
+
+- **Dış ilişkiler**
+
+### Akslar
+
+- Yasama
+    - policy making
+- Yürütme
+    - seffaflik
+    - consensus / voting
+    - secim
+- Yargı
+    - yolsuzluk
+    - adli/ceza
+    - tekelcilik
+
+### Veri Kaynakları
+
+- **Kadına şiddet**
+    - http://www.anitsayac.com/
+    - https://twitter.com/search?q=%23sendeanlat&src=tyah
+    - https://bianet.org/konu/cetele
+    - http://www.cinsomedya.org/
+    - http://www.5harfliler.com/
+    
+- **İnternet ve İfade Özgürlüğü**
+    - http://privacy.cyber-rights.org.tr/
+    - Engelli web
+    
+- **Meclis diplomasisi ve Kanunlar**
+    - https://tbmm.gov.tr
+
+- **İş Cinayetleri**
+    - http://guvenlicalisma.org
+    - 
+- **Genel**
+    - https://sunlightfoundation.com/api/
+    - https://tr.wikipedia.org/
+    - Turkiye istatistik enstitusu
+    - twitter (hastag, mention...)
+    - facebook (social graph...)
+    - google (trends, scholar...)
+    - Wordpress
+    - bianet.org
+    
+### Veri Derleme Yöntemleri
+ - APIler
+ - Web scraper
+ - Excel/Spreadsheet import
+ 
+### Hackathon Programı
+ - ağ haraitalama nedir nasıl kullanılır
+ - temalar/mentorler tanitim
+ - gruplasma
+ - çalışma / mentorship
+ - sunum
+  
+### Çıktılar
+- Wordpress Plugin
+- Canonical Scraper
+  
+### İletişim
+  - slack grubu
+  - gıthub repo
+  - graphcommons
+ 
