@@ -69,7 +69,7 @@
 
 - **İş Cinayetleri**
     - http://guvenlicalisma.org
-    - 
+    - [Yangın Kulesi](http://guvenlicalisma.org/index.php?option=com_content&view=category&id=142:yangin-kulesi&Itemid=229)
 - **Genel**
     - https://sunlightfoundation.com/api/
     - https://tr.wikipedia.org/
@@ -100,3 +100,4 @@
   - slack grubu
   - gıthub repo
   - graphcommons
+ 
