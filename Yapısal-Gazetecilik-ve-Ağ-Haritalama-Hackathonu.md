@@ -10,7 +10,7 @@ Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve 
 
 **Muhtemel tarih:** Ağustos 29-30, 2015
 
-**Mekan:**: Henüz belirlenmedi. 
+**Mekan:** Henüz belirlenmedi. 
 
 ## Hackathon Programı
 
