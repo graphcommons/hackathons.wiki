@@ -1,6 +1,6 @@
-Muhtemel tarih: Ağustos 29-30, 2015 
+**Muhtemel tarih:** Ağustos 29-30, 2015 
 
-Muhtemel mekanlar: İskele47 || Tak || SALT Galata
+**Muhtemel mekanlar:**: İskele47 || Tak || SALT Galata
 
 ### Muhtemel Alanlar ve Mentörler
 
