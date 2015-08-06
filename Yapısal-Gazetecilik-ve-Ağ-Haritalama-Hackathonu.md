@@ -128,7 +128,8 @@ Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTM
     - https://sunlightfoundation.com/api/
 
 ## Yayın platformlarından veri çıkarma
-Yaygın kullanılan yayın platformlarından yapısal veri çıkarma araçları.
+
+Yaygın kullanılan yayın platformlarında biriken içerikten yapısal veri çıkarma araçları. Siz de bildiğiniz kullandığınız yayın platformlarını ekleyebilirsiniz.
 
 - [Wordpress Plugin Development](https://codex.wordpress.org/Writing_a_Plugin)
 - RSS Beslemeleri
