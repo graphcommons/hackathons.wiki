@@ -39,8 +39,9 @@ Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama hak
     - Ahmet Sabanci, Jiyan
     - Aslı Telli
 
-- **Meclis diplomasisi / Kanunlar**
-
+- **Meclis / Kanunlar**
+    - Özlem Zıngıl
+    
 - **Kadına şiddet**
     - İdil Elveriş
 
