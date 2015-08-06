@@ -68,6 +68,8 @@
 
 ### Veri Kaynakları
 
+Veriler çeşitli kaynaklardan API, web scrape, ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir. 
+  
 - **Kadına şiddet**
     - http://www.anitsayac.com/
     - https://twitter.com/search?q=%23sendeanlat&src=tyah
@@ -76,8 +78,8 @@
     - http://www.5harfliler.com/
     
 - **İnternet ve İfade Özgürlüğü**
-    - http://privacy.cyber-rights.org.tr/
-    - Engelli web
+    - http://privacy.cyber-rights.org.tr
+    - http://engelliweb.com
     
 - **Meclis diplomasisi ve Kanunlar**
     - https://tbmm.gov.tr
@@ -88,25 +90,18 @@
 - **Genel**
     - https://sunlightfoundation.com/api/
     - https://tr.wikipedia.org/
-    - Turkiye istatistik enstitusu
-    - twitter (hastag, mention...)
-    - facebook (social graph...)
-    - google (trends, scholar...)
-    - Wordpress
-    - bianet.org
+    - http://www.tuik.gov.tr/
+    - [Twitter API](https://dev.twitter.com/overview/documentation)
+    - [Facebook Social Graph API](https://developers.facebook.com/docs/graph-api) 
+    - [Google APIs](https://code.google.com/apis/console)
+    - [Wordpress Plugin Development](https://codex.wordpress.org/Writing_a_Plugin)
     
-### Veri Derleme Yöntemleri
- - APIler
- - Web scraper
- - Excel/Spreadsheet import
-   
 ### Çalışma çıktılarının muhtemel formatları
-- Wordpress Plugin
-- Canonical Scrape
+- Wordpress Pluginler
+- Canonical Scrape Uygulamaları
 - Kütüphaneler
   
 ### İletişim
-  - slack grubu
-  - gıthub repo
-  - graphcommons
- 
+  - https://github.com/graphcommons/hackathons
+  - https://graphcommons.com
+ - Graph Commons Hackathon Slack grubu
