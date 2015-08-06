@@ -1,4 +1,4 @@
-<img style="float:right; width: 240px" src="http://blog.graphcommons.com/wp-content/uploads/2014/12/graphcommons-collaborative-mapping.png">
+<img style="width: 240px; float:right;" src="http://blog.graphcommons.com/wp-content/uploads/2014/12/graphcommons-collaborative-mapping.png">
 
 Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar genellikle düz yazı olarak üretiliyor, yayınlandıktan kısa bir süre sonra değerleri oldukça azalabiliyor ve tekrar tekrar kullanımı mümkün olamıyor.
 
