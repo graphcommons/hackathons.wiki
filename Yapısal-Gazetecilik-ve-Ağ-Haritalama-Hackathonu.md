@@ -6,9 +6,9 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 Çalışma şu aşamalarda olacak: 
 
-**Ağ Modelleme** – Mentörlerin uzmanlık alanları ile katılımcıların teknik bilgileri ilgili verilerin modellenmesi aşamasında kesişecek. Kağıt kalemle beyin fırtınası şeklinde yapılacak bu aşamada alandaki önemli aktörler ve aralarındaki kritik ilişkiler belirlenecek. Aciliyet gerektiren sorular ve aranan cevaplar belirlenecek.
+**Ağ Modelleme** – Mentörlerin uzmanlık alanları ile katılımcıların teknik bilgileri ilgili verilerin modellenmesi aşamasında kesişecek. Kağıt kalemle beyin fırtınası şeklinde yapılacak bu çalışmada, alandaki önemli aktörler ve aralarındaki kritik ilişkiler belirlenecek. Aciliyet gerektiren sorular ve aranan cevaplar belirlenecek.
 
-**Araç Geliştirme** – Çıkartılan modeller doğrultusunda katılımcılar verilerin programatik olarak derleneceği araçlar geliştirilecek. _Veri derleme araçları_ modele göre özelleştirilebilecek. Araçların ilk çalışan prototipleri aynı gün içerisinde geliştirilecek. Beta versiyonu neler içermeli daha gelişkin versiyonlarde neler yapılabilir tartışılacak.
+**Araç Geliştirme** – Çıkartılan modeller doğrultusunda katılımcılar verilerin programatik olarak derleneceği araçlar geliştirecek. _Veri derleme araçları_ modele göre özelleştirilebilecek. Araçların ilk çalışan prototipleri aynı gün içerisinde geliştirilecek. Beta versiyonu neler içermeli daha gelişkin versiyonlarda neler yapılabilir tartışılacak.
 
 **Haritalama** – *Veri derleme araçları*'nın derleyip çıkaracağı yapısal veriler Graph Commons platformuna aktarılarak interaktif ağ haritaları yaratılacak.
 
