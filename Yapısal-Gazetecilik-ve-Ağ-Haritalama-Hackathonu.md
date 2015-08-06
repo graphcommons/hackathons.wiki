@@ -115,12 +115,12 @@ Veriler çeşitli kaynaklardan API, web scrape, ya da varsa Excel/Spreadsheet'te
     - [Yangın Kulesi](http://guvenlicalisma.org/index.php?option=com_content&view=category&id=142:yangin-kulesi&Itemid=229)
 
 - **Genel**
-    - https://sunlightfoundation.com/api/
     - https://tr.wikipedia.org/
     - https://www.wikidata.org
     - http://www.tuik.gov.tr/
     - [Google APIs](https://code.google.com/apis/console)
     - http://www.nytimes.com/pages/topics/
+    - https://sunlightfoundation.com/api/
 
 ### Yayın platformlarından veri çıkarma
 Yaygın kullanılan yayın platformlarından yapısal veri çıkarma araçları.
