@@ -90,11 +90,13 @@ Veriler çeşitli kaynaklardan API, web scrape, ya da varsa Excel/Spreadsheet'te
 - **Genel**
     - https://sunlightfoundation.com/api/
     - https://tr.wikipedia.org/
+    - https://www.wikidata.org
     - http://www.tuik.gov.tr/
     - [Twitter API](https://dev.twitter.com/overview/documentation)
     - [Facebook Social Graph API](https://developers.facebook.com/docs/graph-api)
     - [Google APIs](https://code.google.com/apis/console)
     - [Wordpress Plugin Development](https://codex.wordpress.org/Writing_a_Plugin)
+    - http://www.nytimes.com/pages/topics/
 
 ### Çalışma çıktılarının muhtemel formatları
 - Wordpress Pluginler
