@@ -20,7 +20,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 - Programlama becerileriniz
 - İlgilendiğiniz konular
 - Takım olarak katılıyorsanız kaç kişisiniz?
-- İletişim adresi
+- İletişim adresiniz
 
 ## Hackathon Programı
 
@@ -53,16 +53,16 @@ Aşağıdaki konular siyasa yapımı, şeffaflık / yolsuzluk, ayrımcılık, te
 
 - **İnternet ve İfade Özgürlüğü**
     - Alternatif Bilişim
-    - Ahmet Sabanci, Jiyan
     - Aslı Telli
-
+    - Ahmet Sabanci, Jiyan
+    
 - **Meclis / Kanunlar**
     - Özlem Zıngıl
 
 - **Kadına şiddet**
     - İdil Elveriş
 
-- **LGBTİ**
+- **LGBTİ ayrımcılığı**
     - Çiçek Tahaoğlu
 
 - **İş Cinayetleri**
