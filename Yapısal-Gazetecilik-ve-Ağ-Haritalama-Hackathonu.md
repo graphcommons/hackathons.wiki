@@ -1,6 +1,6 @@
 **Muhtemel tarih:** Ağustos 29-30, 2015
 
-**Muhtemel mekanlar:**: İskele47 || Tak || SALT Galata, İstanbul
+**Muhtemel mekanlar:**: İskele47 || [TAK](http://takortak.org/atolye/kadikoy/) || SALT Galata, İstanbul
 
 ## Hackathon Programı
 
