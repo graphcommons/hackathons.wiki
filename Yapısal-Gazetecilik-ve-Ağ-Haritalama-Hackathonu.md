@@ -1,6 +1,6 @@
-_Yapısal Gazetecilik ve Ağ Haritalama Hackathonu_ çeşitli sivil toplum alanlarındaki verilerin (önemli aktörlerin ve aralarındaki kritik ilişkilerin) modellenmesini ve bilgisayar programları ile derlenerek ilişki haritalarının çıkarılmasını amaçlar. 
+_Yapısal Gazetecilik ve Ağ Haritalama Hackathonu_ çeşitli sivil toplum alanlarındaki verilerin (önemli aktörlerin ve aralarındaki kritik ilişkilerin) modellenmesini ve bilgisayar programları ile derlenerek ilişki haritalarının çıkarılmasını amaçlar.
 
-Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama hakkında bilgi ve becerilerini geliştirirken diğer yanda tekrar tekrar kullanılabilir araçlar üretecekler. 
+Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama hakkında bilgi ve becerilerini geliştirirken diğer yanda tekrar tekrar kullanılabilir araçlar üretecekler.
 
 *Ağ Modelleme* – Mentrölerin uzmanlık alanları ile katılımcıların teknik bilgileri alan ile ilgili verilerin modellenmesi aşamasında kesişecek. Bu aşamada alandaki önemli aktörler ve aralarındaki kritik ilişkiler belirlenecek.
 
@@ -30,12 +30,16 @@ Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama hak
 ### Muhtemel Alanlar ve Mentörler
 
 - **Ekoloji / Kent Hakkı**
-    - Elif İnce, Yaşar Adanalı
+    - Elif İnce
+    - Yaşar Adanalı
+    - imece
 
 - **İnternet ve İfade Özgürlüğü**
-    - Altbil, ahmet sabanci, Jiyan
+    - Alternatif Bilişim
+    - Ahmet Sabanci, Jiyan
+    - Aslı Telli
 
-- **Meclis diplomasisi**
+- **Meclis diplomasisi / Kanunlar**
 
 - **Kadına şiddet**
     - İdil Elveriş
@@ -49,8 +53,10 @@ Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama hak
 - **Engelli hakları**
     - Nilay bianet
 
-- **Ekonomi Tekelcilik ve Yolsuzluk**
+- **Ekonomi Tekelcilik, Yolsuzluk, Şeffaflık**
     - Mustafa Sönmez
+    - Esra Gürakar
+    - Özlem Zıngıl
 
 - **Medya sahipliği**
     - Murat İnceoglu
@@ -58,7 +64,7 @@ Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama hak
 
 - **Göçmen sorunları**
 
-- **Azzınlıklar**
+- **Azınlıklar**
 
 - **Polis siddeti**
 
