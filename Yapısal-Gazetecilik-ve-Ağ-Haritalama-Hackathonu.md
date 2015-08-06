@@ -11,7 +11,6 @@
     - Altbil, ahmet sabanci, Jiyan
 
 - **Meclis diplomasisi**
-    -
 
 - **Kadına şiddet**
     - İdil Elveriş
