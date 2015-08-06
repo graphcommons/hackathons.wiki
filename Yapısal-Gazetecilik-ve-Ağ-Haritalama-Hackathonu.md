@@ -60,7 +60,7 @@ Aşağıdaki konular siyasa yapımı, şeffaflık / yolsuzluk, ayrımcılık, te
 
 - **Meclis / Kanunlar**
     - Özlem Zıngıl
-    
+
 - **Ekonomi Tekelcilik, Yolsuzluk, Şeffaflık**
     - Mustafa Sönmez
     - Esra Gürakar
@@ -131,14 +131,14 @@ Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTM
 
 ## Yayın platformlarından veri çıkarma
 
-Yaygın kullanılan yayın platformlarında biriken içerikten yapısal veri çıkarma araçları. Siz de bildiğiniz kullandığınız yayın platformlarını ekleyebilirsiniz.
+Yaygın kullanılan yayın platformlarında biriken içerikten haritalanmak üzere yapısal veri çıkarma araçları. Siz de bildiğiniz kullandığınız yayın platformlarını ekleyebilirsiniz.
 
 - [Wordpress Plugin Development](https://codex.wordpress.org/Writing_a_Plugin)
 - RSS Beslemeleri
 - [Twitter API](https://dev.twitter.com/overview/documentation)
 - [Facebook Social Graph API](https://developers.facebook.com/docs/graph-api)
 
-## Çalışmalardan çıktılarının muhtemel formatları
+## Çalışma çıktılarının muhtemel formatları
 - Wordpress pluginler
 - API'den haritaya çeviren uygulamalar
 - Canonical scrape Uygulamaları
