@@ -2,15 +2,15 @@ _Yapısal Gazetecilik ve Ağ Haritalama Hackathonu_ çeşitli sivil toplum alanl
 
 Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve analizi konusunda bilgi ve becerilerini geliştirirken diğer yanda tekrar tekrar kullanılabilir araçlar üretecekler.
 
-*Ağ Modelleme* – Mentrölerin uzmanlık alanları ile katılımcıların teknik bilgileri alan ile ilgili verilerin modellenmesi aşamasında kesişecek. Bu aşamada alandaki önemli aktörler ve aralarındaki kritik ilişkiler belirlenecek. Sorualcak sorular ve aranan cevaplar belirlenecek. 
+*Ağ Modelleme* – Mentrölerin uzmanlık alanları ile katılımcıların teknik bilgileri alan ile ilgili verilerin modellenmesi aşamasında kesişecek. Bu aşamada alandaki önemli aktörler ve aralarındaki kritik ilişkiler belirlenecek. Sorualcak sorular ve aranan cevaplar belirlenecek.
 
-*Araç Geliştirme* – Mentörlerin bilgileri ışığında modeller çıkartıldıktan sonra, katılımcıların teknik becerisiyle bu modeller doğrultusunda verilerin programatik olarak derleneceği araçlar geliştirilecek. _Veri derleme araçları_ modele göre özelleştirilebilecek. Araçların ilk çalışan prototipleri aynı gün içerisinde geliştirilecek. Beta versiyonu neler içermeli, ve versiyon 1 ve 1.2 neler içermeli tartışılacak. 
+*Araç Geliştirme* – Mentörlerin bilgileri ışığında modeller çıkartıldıktan sonra, katılımcıların teknik becerisiyle bu modeller doğrultusunda verilerin programatik olarak derleneceği araçlar geliştirilecek. _Veri derleme araçları_ modele göre özelleştirilebilecek. Araçların ilk çalışan prototipleri aynı gün içerisinde geliştirilecek. Beta versiyonu neler içermeli, ve versiyon 1 ve 1.2 neler içermeli tartışılacak.
 
 *Haritalama* – *Veri derleme araçları*'nın oluşturacağı yapısal veriler Graph Commons platformuna aktarılarak interaktif ağ haritaları yaratılacak.
 
 **Muhtemel tarih:** Ağustos 29-30, 2015
 
-**Muhtemel mekanlar:**: İskele47 || [TAK](http://takortak.org/atolye/kadikoy/) || SALT Galata, İstanbul
+**Mekan:**: Henüz belirlenmedi. 
 
 ## Hackathon Programı
 
