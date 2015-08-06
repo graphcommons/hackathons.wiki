@@ -122,4 +122,4 @@ Veriler çeşitli kaynaklardan API, web scrape, ya da varsa Excel/Spreadsheet'te
 ### İletişim
   - https://github.com/graphcommons/hackathons
   - https://graphcommons.com
-  - Graph Commons Hackathon Slack grubu
+  - Graph Commons Slack grubu
