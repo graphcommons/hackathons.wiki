@@ -1,7 +1,8 @@
 Ağustos 29-30, 2015
 İskele47, Tak, ya da SALT Galata
 
-### Alanlar
+### Planlann Alanlar ve Mentörler
+
 - **Ekoloji / Kent Hakkı**
     - Elif İnce, Yaşar Adanalı
     
