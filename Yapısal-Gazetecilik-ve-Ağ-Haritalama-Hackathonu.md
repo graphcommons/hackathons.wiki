@@ -144,7 +144,7 @@ Yaygın kullanılan yayın platformlarında biriken içerikten haritalanmak üze
 - Canonical scrape Uygulamaları
 - Kütüphaneler
 
-## Hackathon içi iletişim
+## Katılımcılar için koordinasyon / iletişim
   - https://github.com/graphcommons/hackathons
   - https://graphcommons.com
   - Graph Commons Slack grubu
