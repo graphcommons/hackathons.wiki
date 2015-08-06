@@ -10,7 +10,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 **Araç Geliştirme** – Çıkartılan modeller doğrultusunda katılımcılar verilerin programatik olarak derleneceği araçlar geliştirecek. _Veri derleme araçları_ modele göre özelleştirilebilecek. Araçların ilk çalışan prototipleri aynı gün içerisinde geliştirilecek. Beta versiyonu neler içermeli daha gelişkin versiyonlarda neler yapılabilir tartışılacak.
 
-**Haritalama** – *Veri derleme araçları*'nın derleyip çıkaracağı yapısal veriler Graph Commons platformuna aktarılarak interaktif ağ haritaları yaratılacak.
+**Haritalama** – *Veri derleme araçları*'nın derleyip çıkaracağı yapısal veriler Graph Commons platformuna aktarılarak interaktif ağ haritaları yaratılacak. Yapılan haritalar okumaya ve analize tabi tutulacak. 
 
 **Muhtemel tarih:** Ağustos 29-30, 2015
 
