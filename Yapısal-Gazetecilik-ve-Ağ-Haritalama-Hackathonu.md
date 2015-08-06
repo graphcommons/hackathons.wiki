@@ -68,7 +68,7 @@ Aşağıdaki konular siyasa yapımı, şeffaflık / yolsuzluk, ayrımcılık, te
     - Aslı Odman
 
 - **Engelli hakları**
-    - Nilay bianet
+    - Nilay Vardar
 
 - **Ekonomi Tekelcilik, Yolsuzluk, Şeffaflık**
     - Mustafa Sönmez
