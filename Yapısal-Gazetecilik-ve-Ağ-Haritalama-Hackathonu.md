@@ -16,7 +16,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 **Mekan:** Henüz belirlenmedi.
 
-**[Başvuru formu]()**
+**Başvuru formu:**
 - Programlama becerileriniz
 - İlgilendiğiniz konular
 - Takım olarak katılıyorsanız kaç kişisiniz?
