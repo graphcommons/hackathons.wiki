@@ -36,6 +36,8 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 ## Muhtemel Alanlar ve Mentörler
 
+Aşağıdaki konular siyasa yapımı, şeffaflık / yolsuzluk, ayrımcılık, tekelcilik gibi akslarda ele alınabilir. Her konu için bir ya da daha fazla mentor olacaktır. 
+
 - **Ekoloji / Kent Hakkı**
     - Elif İnce
     - Yaşar Adanalı
@@ -84,13 +86,6 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 - ...
 
-## Akslar
-
-- Siyasa yapımı
-- Şeffaflık / Yolsuzluk
-- Ayrımcılık
-- Tekelcilik
-- ...
 
 ## Veri Kaynakları
 
