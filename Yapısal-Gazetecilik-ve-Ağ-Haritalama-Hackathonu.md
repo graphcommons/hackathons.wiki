@@ -55,7 +55,7 @@ Aşağıdaki konular siyasa yapımı, şeffaflık / yolsuzluk, ayrımcılık, te
     - Alternatif Bilişim
     - Aslı Telli
     - Ahmet Sabanci, Jiyan
-    
+
 - **Meclis / Kanunlar**
     - Özlem Zıngıl
 
@@ -136,9 +136,10 @@ Yaygın kullanılan yayın platformlarında biriken içerikten yapısal veri ç�
 - [Twitter API](https://dev.twitter.com/overview/documentation)
 - [Facebook Social Graph API](https://developers.facebook.com/docs/graph-api)
 
-## Çalışma çıktılarının muhtemel formatları
-- Wordpress Pluginler
-- Canonical Scrape Uygulamaları
+## Çalışmalardan çıktılarının muhtemel formatları
+- Wordpress pluginler
+- API'den haritaya çeviren uygulamalar
+- Canonical scrape Uygulamaları
 - Kütüphaneler
 
 ## Hackathon içi iletişim
