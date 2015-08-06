@@ -2,15 +2,15 @@ _Yapısal Gazetecilik ve Ağ Haritalama Hackathonu_ çeşitli sivil toplum alanl
 
 Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama hakkında bilgi ve becerilerini geliştirirken diğer yanda tekrar tekrar kullanılabilir araçlar üretecekler. 
 
-Mentrölerin uzmanlık alanları ile katılımcıların teknik bilgileri alan ile ilgili verilerin modellenmesi aşamasında kesişecek. Mentörlerin bilgileri ışığında modeller çıkartıldıktan sonra katılımcıların teknik becerisiyle veriler programatik olarak derlenecek ve Graph Commons platformu ile interaktif ağ haritaları yaratılacak. 
+*Ağ Modelleme* – Mentrölerin uzmanlık alanları ile katılımcıların teknik bilgileri alan ile ilgili verilerin modellenmesi aşamasında kesişecek. Bu aşamada alandaki önemli aktörler ve aralarındaki kritik ilişkiler belirlenecek.
 
+*Araç Geliştirme* – Mentörlerin bilgileri ışığında modeller çıkartıldıktan sonra, katılımcıların teknik becerisiyle bu modeller doğrultusunda verilerin programatik olarak derleneceği araçlar geliştirilecek. _Veri derleme araçları_ modele göre özelleştirilebilecek.
+
+*Haritalama* – *Veri derleme araçları*'nın oluşturacağı yapısal veriler Graph Commons platformuna aktarılarak interaktif ağ haritaları yaratılacak.
 
 **Muhtemel tarih:** Ağustos 29-30, 2015
 
 **Muhtemel mekanlar:**: İskele47 || [TAK](http://takortak.org/atolye/kadikoy/) || SALT Galata, İstanbul
-
-Her çalışma temelde bir alanı tarayıp aktörler ve ilişkiler çıkaran ve dolayısıyla ağ haritalamaya uygun hale getiren bir bilgisayar programı.
-
 
 ## Hackathon Programı
 
