@@ -11,7 +11,7 @@
     - Altbil, ahmet sabanci, Jiyan
 
 - **Meclis diplomasisi**
-
+    
 - **Kadına şiddet**
     - İdil Elveriş
 
@@ -29,7 +29,7 @@
 
 - **Medya sahipliği**
     - Murat İnceoglu
-    - Gökhan Biçici, dokuz8
+    - Ceren Sözeri
 
 - **Göçmen sorunları**
 
@@ -45,16 +45,11 @@
 
 ### Akslar
 
-- Yasama
-    - policy making
-- Yürütme
-    - seffaflik
-    - consensus / voting
-    - secim
-- Yargı
-    - yolsuzluk
-    - adli/ceza
-    - tekelcilik
+- Siyasa yapımı
+- Şeffaflık
+- Yolsuzluk
+- Ayrımcılık
+- Tekelcilik
 
 ### Veri Kaynakları
 
@@ -105,4 +100,3 @@
   - slack grubu
   - gıthub repo
   - graphcommons
- 
