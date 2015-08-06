@@ -25,20 +25,21 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 ## Hackathon Programı
 
 - **Birinci gün**
- - 10:00 - 11:00 Giriş
-    - Yapısal gazetecilik nedir?
-    - Ağ haritalama nedir, nasıl kullanılır?
-    - Ağ haritaları nasıl okunur?
- - 11:00 - 12:00 Temalar ve mentörler
- - 12:00 - 12:30 Gruplar oluşturma
- - 14:00 - 19:00 Çalışma / Danışma
-    - Ağ modelleme
-    - Araç geliştirme
+    - 10:00 - 11:00 Giriş
+        - Yapısal gazetecilik nedir?
+        - Ağ haritalama nedir, nasıl kullanılır?
+        - Ağ haritaları nasıl okunur?
+    - 11:00 - 12:00 Temalar ve mentörler
+    - 12:00 - 12:30 Gruplar oluşturma
+    - 12:30 - 13:30 Yemek (mekanda)
+    - 14:00 - 19:00 Çalışma / Danışma
+        - Ağ modelleme
+        - Araç geliştirme
 
 - **İkinci Gün**
- - 10:00 - 11:00 Çalışmalar hakkkında geri bildirim
- - 11:00 - 16:00 Çalışmaların toparlanması
- - 17:00 - 19:00 Çalışmaların sunumları
+    - 10:00 - 11:00 Çalışmalar hakkkında geri bildirim
+    - 11:00 - 16:00 Çalışma (yemek mekanda)
+    - 17:00 - 19:00 Sunumlar
 
 ## Muhtemel Alanlar ve Mentörler
 
