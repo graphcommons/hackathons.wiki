@@ -18,8 +18,8 @@ Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve 
  - 10:00 - 11:00 Giriş
     - Ağ haritalama nedir, nasıl kullanılır?
     - Yapısal gazetecilik nedir?
- - 11:00 - 12:00 Temalar/mentorler
- - 12:00 - 12:30 Gruplaşma
+ - 11:00 - 12:00 Temalar ve mentörler
+ - 12:00 - 12:30 Gruplar oluşturma
  - 14:00 - 19:00 Çalışma / Danışma
     - Ağ modelleme 
     - Araç geliştirme
