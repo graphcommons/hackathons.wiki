@@ -94,7 +94,9 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 ### Veri Kaynakları
 
-Veriler çeşitli kaynaklardan API, web scrape, ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir.
+Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTML tablo, wiki sayfası vb), ya da tam yapısal (API, veritabanı vb) olabilir. Düz metinler ve yarı yapısal kaynaklar scrape edilebilir, APIler ve açık veritabanları programatik olarak sorgulanabilir ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir.
+
+Çeşitli alanlara göre bulduğumuz veri kaynakları şöyle, siz de bildiklerinizi bulduklarınızı ekleyebilirsiniz.
 
 - **Kadına şiddet**
     - http://www.anitsayac.com/
