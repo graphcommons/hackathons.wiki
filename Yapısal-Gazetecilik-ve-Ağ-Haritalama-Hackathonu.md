@@ -1,10 +1,10 @@
-**Muhtemel tarih:** Ağustos 29-30, 2015 
+**Muhtemel tarih:** Ağustos 29-30, 2015
 
 **Muhtemel mekanlar:**: İskele47 || Tak || SALT Galata, İstanbul
 
 ## Hackathon Programı
 
-- **Birinci Gün**
+- **Birinci gün**
  - 10:00 - 11:00 Giriş
     - Ağ haritalama nedir, nasıl kullanılır?
     - Yapısal gazetecilik nedir?
@@ -12,21 +12,21 @@
  - 12:00 - 12:30 Gruplaşma
  - 14:00 - 19:00 Çalışma / Danışma
 
-- **İkinci gün**
+- **İkinci Gün**
  - 10:00 - 11:00 Çalışmalar hakkkında geri bildirim
- - 11:00 - 16:00 Çalışmaların toparlanması 
+ - 11:00 - 16:00 Çalışmaların toparlanması
  - 17:00 - 19:00 Çalışmaların sunumları
- 
+
 ### Muhtemel Alanlar ve Mentörler
 
 - **Ekoloji / Kent Hakkı**
     - Elif İnce, Yaşar Adanalı
-    
+
 - **İnternet ve İfade Özgürlüğü**
     - Altbil, ahmet sabanci, Jiyan
 
 - **Meclis diplomasisi**
-    
+
 - **Kadına şiddet**
     - İdil Elveriş
 
@@ -68,19 +68,19 @@
 
 ### Veri Kaynakları
 
-Veriler çeşitli kaynaklardan API, web scrape, ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir. 
-  
+Veriler çeşitli kaynaklardan API, web scrape, ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir.
+
 - **Kadına şiddet**
     - http://www.anitsayac.com/
     - https://twitter.com/search?q=%23sendeanlat&src=tyah
     - https://bianet.org/konu/cetele
     - http://www.cinsomedya.org/
     - http://www.5harfliler.com/
-    
+
 - **İnternet ve İfade Özgürlüğü**
     - http://privacy.cyber-rights.org.tr
     - http://engelliweb.com
-    
+
 - **Meclis diplomasisi ve Kanunlar**
     - https://tbmm.gov.tr
 
@@ -92,16 +92,16 @@ Veriler çeşitli kaynaklardan API, web scrape, ya da varsa Excel/Spreadsheet'te
     - https://tr.wikipedia.org/
     - http://www.tuik.gov.tr/
     - [Twitter API](https://dev.twitter.com/overview/documentation)
-    - [Facebook Social Graph API](https://developers.facebook.com/docs/graph-api) 
+    - [Facebook Social Graph API](https://developers.facebook.com/docs/graph-api)
     - [Google APIs](https://code.google.com/apis/console)
     - [Wordpress Plugin Development](https://codex.wordpress.org/Writing_a_Plugin)
-    
+
 ### Çalışma çıktılarının muhtemel formatları
 - Wordpress Pluginler
 - Canonical Scrape Uygulamaları
 - Kütüphaneler
-  
+
 ### İletişim
   - https://github.com/graphcommons/hackathons
   - https://graphcommons.com
- - Graph Commons Hackathon Slack grubu
+  - Graph Commons Hackathon Slack grubu
