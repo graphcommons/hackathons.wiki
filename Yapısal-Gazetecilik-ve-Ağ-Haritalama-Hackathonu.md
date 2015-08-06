@@ -138,10 +138,10 @@ Yaygın kullanılan yayın platformlarında biriken içerikten haritalanmak üze
 - [Twitter API](https://dev.twitter.com/overview/documentation)
 - [Facebook Social Graph API](https://developers.facebook.com/docs/graph-api)
 
-## Çalışma çıktılarının muhtemel formatları
+## Muhtemel çalışma çıktıları
 - Wordpress pluginler
 - API'den haritaya çeviren uygulamalar
-- Canonical scrape Uygulamaları
+- Canonical scrape uygulamaları
 - Kütüphaneler
 
 ## Katılımcılar için koordinasyon / iletişim
