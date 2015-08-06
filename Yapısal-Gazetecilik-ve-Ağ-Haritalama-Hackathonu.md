@@ -137,7 +137,7 @@ Yaygın kullanılan yayın platformlarından yapısal veri çıkarma araçları.
 - Canonical Scrape Uygulamaları
 - Kütüphaneler
 
-## İletişim
+## Hackathon içi iletişim
   - https://github.com/graphcommons/hackathons
   - https://graphcommons.com
   - Graph Commons Slack grubu
