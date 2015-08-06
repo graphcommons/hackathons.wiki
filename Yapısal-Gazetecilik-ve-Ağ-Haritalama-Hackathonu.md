@@ -1,6 +1,6 @@
 _Yapısal Gazetecilik ve Ağ Haritalama Hackathonu_ çeşitli sivil toplum alanlarındaki verilerin (önemli aktörlerin ve aralarındaki kritik ilişkilerin) modellenmesini ve bilgisayar programları ile derlenerek ilişki haritalarının çıkarılmasını amaçlar.
 
-Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama hakkında bilgi ve becerilerini geliştirirken diğer yanda tekrar tekrar kullanılabilir araçlar üretecekler.
+Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve analizi konusunda bilgi ve becerilerini geliştirirken diğer yanda tekrar tekrar kullanılabilir araçlar üretecekler.
 
 *Ağ Modelleme* – Mentrölerin uzmanlık alanları ile katılımcıların teknik bilgileri alan ile ilgili verilerin modellenmesi aşamasında kesişecek. Bu aşamada alandaki önemli aktörler ve aralarındaki kritik ilişkiler belirlenecek.
 
@@ -41,7 +41,7 @@ Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama hak
 
 - **Meclis / Kanunlar**
     - Özlem Zıngıl
-    
+
 - **Kadına şiddet**
     - İdil Elveriş
 
@@ -78,8 +78,7 @@ Eli kod tutan kişilerden oluşacak katılımcılar bir yanda ağ haritalama hak
 ### Akslar
 
 - Siyasa yapımı
-- Şeffaflık
-- Yolsuzluk
+- Şeffaflık / Yolsuzluk
 - Ayrımcılık
 - Tekelcilik
 
