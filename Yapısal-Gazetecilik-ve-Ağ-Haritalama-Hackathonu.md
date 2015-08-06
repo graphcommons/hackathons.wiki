@@ -21,13 +21,14 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 - İlgilendiğiniz konular
 - Takım olarak katılıyorsanız kaç kişisiniz?
 - İletişim adresi
-    
+
 ## Hackathon Programı
 
 **Birinci gün**
+- 09:30 - 10:00 Checkin & kahve
 - 10:00 - 11:00 Giriş
     - Yapısal gazetecilik nedir?
-    - Ağ haritalama nedir, nasıl kullanılır?
+    - Ağ haritalama nedir, nasıl yapılır?
     - Ağ haritaları nasıl okunur?
 - 11:00 - 12:00 Temalar ve mentörler
 - 12:00 - 12:30 Gruplar oluşturma
@@ -43,7 +44,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 ## Muhtemel Alanlar ve Mentörler
 
-Aşağıdaki konular siyasa yapımı, şeffaflık / yolsuzluk, ayrımcılık, tekelcilik gibi akslarda ele alınabilir. Her konu için bir ya da daha fazla mentor olacaktır. 
+Aşağıdaki konular siyasa yapımı, şeffaflık / yolsuzluk, ayrımcılık, tekelcilik gibi akslarda ele alınabilir. Her konu için bir ya da daha fazla mentor olacaktır.
 
 - **Ekoloji / Kent Hakkı**
     - Elif İnce
