@@ -1,5 +1,7 @@
 <img style="float:right; width: 200px" src="http://blog.graphcommons.com/wp-content/uploads/2014/12/graphcommons-collaborative-mapping.png">
 
+## Ağlarımızı birbirine örüyoruz!  
+
 Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar genellikle düz yazı olarak üretiliyor, yayınlandıktan kısa bir süre sonra değerleri oldukça azalabiliyor ve tekrar tekrar kullanımı mümkün olamıyor.
 
 Halbuki yazılanların içinde gömülü çok detaylı ve değerli bilgiler mevcut, bu bilgiler yapısallaştırılarak yeniden kullanılabilir veri parçacıklarına dönüştürülebilir. Böylece hem farklı bağlamlardaki işlerin içinde yeni ilişkiler kurarak kullanılabilir, hem daha sonra bu bilgilerle karşılaşanlar için birer referans kaynağı oluşturur. Bunu yapabilmenin bir yolu ise “ilişki haritalama” ya da "ağ haritalama"dan geçmekte.
