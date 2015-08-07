@@ -1,6 +1,6 @@
 <img style="float:right; width: 200px" src="http://blog.graphcommons.com/wp-content/uploads/2014/12/graphcommons-collaborative-mapping.png">
 
-## Ağlarımızı birbirine örüyoruz!  
+## Bilgi ağları örüyoruz!
 
 Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar genellikle düz yazı olarak üretiliyor, yayınlandıktan kısa bir süre sonra değerleri oldukça azalabiliyor ve tekrar tekrar kullanımı mümkün olamıyor.
 
