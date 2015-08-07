@@ -1,6 +1,6 @@
 <img style="float:right; width: 200px" src="http://blog.graphcommons.com/wp-content/uploads/2014/12/graphcommons-collaborative-mapping.png">
 
-## Ağlar örüyoruz!
+## Bilgi ağları örüyoruz!
 
 Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar genellikle düz yazı olarak üretiliyor, yayınlandıktan kısa bir süre sonra değerleri oldukça azalabiliyor ve tekrar tekrar kullanımı mümkün olamıyor.
 
@@ -142,6 +142,7 @@ Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTM
     - [Google APIs](https://code.google.com/apis/console)
     - http://www.nytimes.com/pages/topics/
     - https://sunlightfoundation.com/api/
+    - [Avrupa İnsan Hakları Mahkemesi Veritabanı](http://hudoc.echr.coe.int/)
 
 ## Yayın platformlarından veri çıkarma
 
