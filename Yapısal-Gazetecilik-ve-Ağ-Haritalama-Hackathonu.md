@@ -143,6 +143,7 @@ Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTM
     - http://www.nytimes.com/pages/topics/
     - https://sunlightfoundation.com/api/
     - [Avrupa İnsan Hakları Mahkemesi Veritabanı](http://hudoc.echr.coe.int/)
+    - http://data.worldbank.org
 
 ## Yayın platformlarından veri çıkarma
 
