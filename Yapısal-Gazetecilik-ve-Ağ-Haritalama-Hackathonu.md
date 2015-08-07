@@ -2,7 +2,7 @@
 
 Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar genellikle düz yazı olarak üretiliyor, yayınlandıktan kısa bir süre sonra değerleri oldukça azalabiliyor ve tekrar tekrar kullanımı mümkün olamıyor.
 
-Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcut, bu veriler yapısallaştırılarak yeniden kullanılabilir veri parçacıklarına dönüştürülebilir. Bunu yapabilmenin bir yolu ise “ilişki haritalama” ya da "ağ haritalama".
+Halbuki yazılanların içinde gömülü çok detaylı ve değerli bilgiler mevcut, bu bilgiler yapısallaştırılarak yeniden kullanılabilir veri parçacıklarına dönüştürülebilir. Bunu yapabilmenin bir yolu ise “ilişki haritalama” ya da "ağ haritalama".
 
 *Yapısal Gazetecilik ve Ağ Haritalama Hackathonu* gazetecilik ve sivil toplum alanında çeşitli konulara dair verilerin modellenmesini ve bilgisayar programları ile türlü kaynaklardan derlenerek ilişki haritalarının çıkarılmasını amaçlar. "Eli kod tutan" kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve analizi konusunda bilgi ve becerilerini geliştirirken diğer yanda alanında uzman mentörlerin desteğiyle tekrar tekrar kullanılabilir araçlar üretecekler.
 
@@ -14,15 +14,27 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli veriler mevcu
 
 **3. Haritalama** – *Veri derleme araçları* ile derlenen veriler **[Graph Commons](https://graphcommons.com)** platformuna aktarılarak interaktif ağ haritaları yaratılacak. Yapılan haritalar okumaya / analize tabi tutulacak ve platform üzerinde yayınlanacak.
 
-**Muhtemel tarih:** Ağustos 29-30, 2015
+**Kimler katılmalı?** 
 
-**Mekan:** Henüz belirlenmedi.
+Bilgisayar programlaması yapabilen, yetenekleriyle yaratıcı ve eleştirel uygulamalar geliştirmek isteyenler, ve özellikle gazetecilik ve sivil toplum alanına ilgi gösterenler.
 
-**Başvuru formu:**
+**Katılımcılar nasıl faydalanacak, neler öğrenecek?** 
+
+- Yığın veri ("big data") ile uğraşma becerilerini geliştirme,
+- İlişkisel düşünme ve bilgi mimarisi yeteneklerini iyileştirme, 
+- Ağ haritalama, okuma, ve analizini öğrenme,
+- Programlama yeteneklerini sivil toplum alanında etkin kullanma,
+- Bu konularla ilgilenen diğer programcılarla ve mentörlerle tanışma imkanı.
+
+**Katılmak için başvuru formu (düğme eklenecek):**
 - Programlama becerileriniz
 - İlgilendiğiniz konular
 - Takım olarak katılıyorsanız kaç kişisiniz?
 - İletişim adresiniz
+
+**Muhtemel tarih:** Ağustos 29-30, 2015
+
+**Mekan:** Henüz belirlenmedi.
 
 ## Hackathon Programı
 
