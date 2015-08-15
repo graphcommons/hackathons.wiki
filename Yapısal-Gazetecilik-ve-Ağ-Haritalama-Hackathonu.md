@@ -48,10 +48,9 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
     - Yapısal gazetecilik nedir?
     - Ağ haritalama nedir, nasıl yapılır?
     - Ağ haritaları nasıl okunur?
-- 11:00 - 12:00 Temalar ve mentörler
-- 12:00 - 12:30 Gruplar oluşturma
-- 12:30 - 13:30 Yemek (mekanda)
-- 14:00 - 19:00 Çalışma / Danışma
+- 11:00 - 12:00 Temalar, mentörler ve grup oluşturma
+- 12:00 - 13:00 Yemek
+- 13:30 - 19:00 Çalışma / Danışma
     - Ağ modelleme
     - Araç geliştirme
 
@@ -119,7 +118,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - Ceren Sözeri
 - Kaynaklar
     - [Türkiye Medya Sahipleri Ağı](https://graphcommons.com/graphs/09426282-c311-4b39-be2c-1bd4f93b5771)
-    
+
 #### İş Cinayetleri
 - Mentörler
     - Aslı Odman
@@ -131,9 +130,9 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 - Mentörler
     - Nilay Vardar
 - Kaynaklar
-    - [Türkiye'de engelli hakları](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_engelli_haklar%C4%B1) 
+    - [Türkiye'de engelli hakları](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_engelli_haklar%C4%B1)
     - http://www.engelliler.biz
-    
+
 #### Kadına şiddet
 - Mentörler
     - İdil Elveriş
