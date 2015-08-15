@@ -62,7 +62,9 @@ Bilgisayar programlaması yapabilen, yetenekleriyle yaratıcı ve eleştirel uyg
 
 ## Muhtemel Alanlar, Mentörler, Veri Kaynakları
 
-Her alan için o konuda çalışma yürütmekte olan bir veya daha fazla uzman mentor olacaktır. Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTML tablo, wiki sayfası vb), ya da tam yapısal (API, veritabanı vb) olabilir. Düz metinler ve yarı yapısal kaynaklar scrape edilebilir, APIler ve açık veritabanları programatik olarak sorgulanabilir ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir.
+Her alan için o konuda çalışma yürütmekte olan bir veya daha fazla uzman mentor olacaktır. Hangi aktörler önemli, ne gibi özelliklerine bakılmalı, hangi ilişkiler kritik bu konularda modelleme yaparken yardımcı olacaklar.
+
+Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTML tablo, wiki sayfası vb), ya da tam yapısal (API, veritabanı vb) olabilir. Düz metinler ve yarı yapısal kaynaklar scrape edilebilir, APIler ve açık veritabanları programatik olarak sorgulanabilir ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir.
 
 Lütfen siz de bildiklerinizi bulduklarınızı ekleyin.
 
