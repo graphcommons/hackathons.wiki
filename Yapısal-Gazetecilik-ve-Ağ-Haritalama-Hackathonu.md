@@ -99,6 +99,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - Ahmet Sabancı
 - Kaynaklar
     - https://alternatifbilisim.org
+    - Internet Ungovernance Forum https://iuf.alternatifbilisim.org
     - http://privacy.cyber-rights.org.tr
     - http://engelliweb.com
 
