@@ -46,17 +46,18 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 09:30 - 10:00 Checkin & kahve
 
 10:00 - 11:00 Giriş
-- Yapısal gazetecilik nedir?
-- Ağ haritalama nedir, nasıl yapılır?
-- Ağ haritaları nasıl okunur?
+- Yapısal gazetecilik nedir? (15dk)
+- Ağ haritalama nedir, nasıl yapılır? (15dk)
+- Ağ haritaları nasıl okunur? (15dk)
+- Soru & cevap (15dk)
 
 11:00 - 12:00 Temalar, mentörler ve grup oluşturma
 
-12:00 - 13:00 Yemek
+12:00 - 13:00 Yemek arası
 
-13:30 - 19:00 Çalışma / Danışma
-- Ağ modelleme
-- Araç geliştirme
+13:30 - 19:00 Çalışma
+- Mentörlerle ağ modelleme beyin fırtınası (1 saat)
+- Araç geliştirme (4 saat)
 
 #### İkinci Gün
 09:30 - 10:00 Checkin & kahve
