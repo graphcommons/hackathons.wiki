@@ -6,7 +6,7 @@ Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar ve basın 
 
 Halbuki yazılanların içinde gömülü çok detaylı ve değerli bilgiler mevcut. Bu gömülü bilgiler yapısallaştırılarak yeniden kullanılabilen veri parçacıklarına dönüştürülebilir. Böylece bilgiler hem farklı bağlamlarla yeniden ilişkilendirilebilir, hem de daha sonra bu verilerle karşılaşanlar için birer referans kaynağı oluşturur. Bu şekilde bir üretim yapmanın bir yolu ise “ilişki haritalama” ya da "ağ haritalama" pratiğinden geçmekte.
 
-"Yapısal gazetecilik" ile veri gazeteciliği birbirine yakın gözükse de temelden farklı pratikler. Veri gazeteciliği derlenmiş verilerden analiz ve görselleştirme ile anlam ve haber çıkarmayı amaçlarken, yapısal gazetecilik düz yazıyı ya da araştırma sonuçlarını bir veri yapısına sokmayı amaçlar.
+"Yapısal gazetecilik" ile veri gazeteciliği birbirine yakın gözükse de temelden farklı pratikler. Veri gazeteciliği derlenmiş verilerden analiz ve görselleştirme ile anlam ve haber çıkarmayı amaçlarken, yapısal gazetecilik düz yazıyı ya da araştırma sonuçlarını bir veri yapısına sokarak yeniden kullanım sağlamayı amaçlar.
 
 *Yapısal Gazetecilik ve Ağ Haritalama Hackathonu* gazetecilik ve sivil toplum alanında kritik konulara dair verilerin modellenmesini ve bilgisayar programları ile türlü kaynaklardan yığın veri halinde derlenerek ilişki haritalarının çıkarılmasını amaçlar. "Eli kod tutan" kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve analizi konusunda bilgi ve becerilerini geliştirirken diğer yanda alanında uzman mentörlerin desteğiyle tekrar tekrar kullanılabilir araçlar üretecekler.
 
