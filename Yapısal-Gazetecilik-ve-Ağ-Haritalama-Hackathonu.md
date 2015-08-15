@@ -42,7 +42,7 @@ Bilgisayar programlaması yapabilen, yetenekleriyle yaratıcı ve eleştirel uyg
 
 ## Hackathon Programı
 
-**Birinci gün**
+#### Birinci gün
 - 09:30 - 10:00 Checkin & kahve
 - 10:00 - 11:00 Giriş
     - Yapısal gazetecilik nedir?
@@ -55,10 +55,10 @@ Bilgisayar programlaması yapabilen, yetenekleriyle yaratıcı ve eleştirel uyg
     - Ağ modelleme
     - Araç geliştirme
 
-**İkinci Gün**
+#### İkinci Gün
 - 10:00 - 11:00 Prototiplerin gözden geçirilmesi ve geribildirim
 - 11:00 - 16:00 İyileştirme Çalışmaları (yemek mekanda)
-- 17:00 - 19:00 Sunumlar
+- 17:00 - 19:00 Sunumlar (herkese açık)
 
 ## Muhtemel Alanlar, Mentörler, Veri Kaynakları
 
@@ -120,7 +120,7 @@ Lütfen siz de bildiklerinizi bulduklarınızı ekleyin.
 - Kaynaklar
     - http://guvenlicalisma.org
     - [Yangın Kulesi](http://guvenlicalisma.org/index.php?option=com_content&view=category&id=142:yangin-kulesi&Itemid=229)
-    
+
 #### Engelli hakları
 - Mentörler
     - Nilay Vardar
