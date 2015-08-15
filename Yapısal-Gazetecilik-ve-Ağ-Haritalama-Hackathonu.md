@@ -136,6 +136,11 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 - Kaynaklar
     - [Türkiye Medya Sahipleri Ağı](https://graphcommons.com/graphs/09426282-c311-4b39-be2c-1bd4f93b5771)
     - http://bianet.org/bianet/medya
+    - [Türkiye’de medya sahipliği 2015](http://platform24.org/medya-izleme/813/-hukumeti-destekleyene-butun-kapilar-aciliyor)
+    - [Türkiye'de Medya-İktidar İlişkileri Raporu, 2015](http://platform24.org/Content/Uploads/Editor/T%C3%BCrkiye%E2%80%99de%20Medya-%C4%B0ktidar%20%C4%B0li%C5%9Fkileri-BASKI.pdf)
+    - [RTÜK](http://www.rtuk.org.tr/Home/SolMenu/109#)
+    - [RATEM Sektör Raporu, 2013](http://www.ratem.org/web/RATEM_Sektor_Raporu_2014.pdf)
+    - [Medya temsilcileri Darbeleri Araştırma Komisyonu'na ne anlattı?](http://t24.com.tr/haber/tbmm-darbe-ve-muhtiralari-arastirma-komisyonu-tutanaklari,217339)
 
 #### İş Cinayetleri
 - Mentörler
