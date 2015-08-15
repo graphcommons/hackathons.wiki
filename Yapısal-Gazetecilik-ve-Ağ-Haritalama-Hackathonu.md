@@ -30,11 +30,8 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 - Programlama yeteneklerini sivil toplum alanında etkin kullanma,
 - Bu konularla ilgilenen diğer programcılarla ve mentörlerle tanışma imkanı.
 
-**Katılmak için başvuru formu (form eklenecek):**
-- Programlama becerileriniz
-- İlgilendiğiniz konular
-- Takım olarak katılıyorsanız kaç kişisiniz?
-- İletişim adresiniz
+**Katılım için başvuru formu**
+https://docs.google.com/forms/d/1hs11dAkdyhzZny5y8R1XV8ou5YvfEtai0USCXBjDGV8/viewform
 
 **Muhtemel tarih:** 12-13 Eylül 2015
 
