@@ -21,11 +21,11 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli bilgiler mevc
 
 **3. Haritalama** – *Veri derleme araçları* ile oluşturulan veriler **[Graph Commons](https://graphcommons.com)** platformuna aktarılarak interaktif ağ haritaları yaratılacak. Yapılan haritalar okumaya ve analize tabi tutulacak, tartışılacak ve platform üzerinde yayınlanacak.
 
-**Kimler katılmalı?**
+#### Kimler katılmalı?
 
 Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başka türlerde), yetenekleriyle yaratıcı ve eleştirel uygulamalar geliştirmek isteyenler, ve özellikle hak odaklı gazetecilik ve sivil toplum alanına ilgi gösterenler.
 
-**Katılımcılar nasıl faydalanacak?**
+#### Katılımcılar nasıl faydalanacak?
 
 - Yığın veri ("big data") ile çalışma becerilerini geliştirme,
 - Ağ haritalama, okuma, ve analizini öğrenme,
@@ -33,8 +33,8 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 - Programlama yeteneklerini sivil toplum alanında etkin kullanma,
 - Bu konularla ilgilenen diğer programcılarla ve mentörlerle tanışma imkanı.
 
-**[Katılmak başvuru formu için tıklayın](https://docs.google.com/forms/d/1hs11dAkdyhzZny5y8R1XV8ou5YvfEtai0USCXBjDGV8/viewform
-)**
+#### [Katılım başvuru formu için tıklayın](https://docs.google.com/forms/d/1hs11dAkdyhzZny5y8R1XV8ou5YvfEtai0USCXBjDGV8/viewform)
+
 
 ## Hackathon Programı
 
