@@ -77,16 +77,14 @@ Aşağıdaki konular siyasa yapımı, şeffaflık / yolsuzluk, ayrımcılık, te
 - **Meclis / Kanunlar**
     - Özlem Zıngıl
 
-- **Ekonomi Tekelcilik, Yolsuzluk, Şeffaflık**
+- **Tekelcilik, Yolsuzluk, Şeffaflık**
     - Mustafa Sönmez
     - Esra Gürakar
     - Özlem Zıngıl
 
-- **Kadına şiddet**
-    - İdil Elveriş
-
-- **LGBTİ ayrımcılığı**
-    - Çiçek Tahaoğlu
+- **Medya sahipliği**
+    - Murat İnceoglu
+    - Ceren Sözeri
 
 - **İş Cinayetleri**
     - Aslı Odman
@@ -94,9 +92,11 @@ Aşağıdaki konular siyasa yapımı, şeffaflık / yolsuzluk, ayrımcılık, te
 - **Engelli hakları**
     - Nilay Vardar
 
-- **Medya sahipliği**
-    - Murat İnceoglu
-    - Ceren Sözeri
+- **Kadına şiddet**
+    - İdil Elveriş
+
+- **LGBTİ ayrımcılığı**
+    - Çiçek Tahaoğlu
 
 - **Göçmen sorunları**
 
