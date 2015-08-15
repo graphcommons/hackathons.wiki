@@ -45,11 +45,11 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 #### Birinci gün
 09:30 - 10:00 Checkin & kahve
 
-10:00 - 11:00 Giriş
-- Yapısal gazetecilik nedir? (15dk)
+10:00 - 10:45 Giriş
+- Yapısal gazetecilik nedir? (10dk)
 - Ağ haritalama nedir, nasıl yapılır? (15dk)
-- Ağ haritaları nasıl okunur? (15dk)
-- Soru & cevap (15dk)
+- Ağ haritaları nasıl okunur? (10dk)
+- Soru & cevap (10dk)
 
 11:00 - 12:00 Temalar, mentörler ve grup oluşturma
 
