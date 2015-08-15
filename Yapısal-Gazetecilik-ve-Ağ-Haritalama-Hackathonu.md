@@ -43,22 +43,29 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 ## Hackathon Programı
 
 #### Birinci gün
-- 09:30 - 10:00 Checkin & kahve
-- 10:00 - 11:00 Giriş
-    - Yapısal gazetecilik nedir?
-    - Ağ haritalama nedir, nasıl yapılır?
-    - Ağ haritaları nasıl okunur?
-- 11:00 - 12:00 Temalar, mentörler ve grup oluşturma
-- 12:00 - 13:00 Yemek
-- 13:30 - 19:00 Çalışma / Danışma
-    - Ağ modelleme
-    - Araç geliştirme
+09:30 - 10:00 Checkin & kahve
+
+10:00 - 11:00 Giriş
+- Yapısal gazetecilik nedir?
+- Ağ haritalama nedir, nasıl yapılır?
+- Ağ haritaları nasıl okunur?
+
+11:00 - 12:00 Temalar, mentörler ve grup oluşturma
+
+12:00 - 13:00 Yemek
+
+13:30 - 19:00 Çalışma / Danışma
+- Ağ modelleme
+- Araç geliştirme
 
 #### İkinci Gün
-- 09:30 - 10:00 Checkin & kahve
-- 10:00 - 11:00 Prototiplerin gözden geçirilmesi ve geribildirim
-- 11:00 - 16:00 İyileştirme Çalışmaları (yemek mekanda)
-- 17:00 - 19:00 Sunumlar (herkese açık)
+09:30 - 10:00 Checkin & kahve
+
+10:00 - 11:00 Prototiplerin gözden geçirilmesi ve geribildirim
+
+11:00 - 16:00 İyileştirme Çalışmaları (yemek mekanda)
+
+17:00 - 19:00 Sunumlar (herkese açık)
 
 ## Muhtemel Alanlar, Mentörler, Veri Kaynakları
 
