@@ -36,7 +36,7 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 - Takım olarak katılıyorsanız kaç kişisiniz?
 - İletişim adresiniz
 
-**Muhtemel tarih:** Ağustos 29-30, 2015
+**Muhtemel tarih:** 12-13 Eylül 2015
 
 **Mekan:** Henüz belirlenmedi.
 
