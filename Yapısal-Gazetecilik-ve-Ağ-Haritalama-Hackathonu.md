@@ -77,6 +77,9 @@ Aşağıdaki konular siyasa yapımı, şeffaflık / yolsuzluk, ayrımcılık, te
 - **Meclis / Kanunlar**
     - Özlem Zıngıl
 
+- **Bölgesel Kamu Politikaları ve Yatırımları**
+    - Emel Kurma
+ 
 - **Tekelcilik, Yolsuzluk, Şeffaflık**
     - Mustafa Sönmez
     - Esra Gürakar
