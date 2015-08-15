@@ -150,7 +150,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - [Türkiye'de engelli hakları](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_engelli_haklar%C4%B1)
     - http://www.engelliler.biz
 
-#### Kadına hakları
+#### Kadın hakları
 - Mentörler
     - İdil Elveriş
 - Kaynaklar
@@ -169,7 +169,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - http://www.lambdaistanbul.org
     - http://bianet.org/bianet/lgbti
 
-#### Göçmen sorunları
+#### Göçmen hakları
 
 #### Azınlıklar
 
