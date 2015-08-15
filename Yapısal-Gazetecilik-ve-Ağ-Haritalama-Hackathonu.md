@@ -22,7 +22,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli bilgiler mevc
 
 Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başka türlerde), yetenekleriyle yaratıcı ve eleştirel uygulamalar geliştirmek isteyenler, ve özellikle gazetecilik ve sivil toplum alanına ilgi gösterenler.
 
-**Katılımcılar nasıl faydalanacak, neler öğrenecek?**
+**Katılımcılar nasıl faydalanacak?**
 
 - Yığın veri ("big data") ile çalışma becerilerini geliştirme,
 - Ağ haritalama, okuma, ve analizini öğrenme,
@@ -122,8 +122,8 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 
 #### Medya sahipliği
 - Mentörler
-    - Murat İnceoglu
     - Ceren Sözeri
+    - Murat İnceoglu
 - Kaynaklar
     - [Türkiye Medya Sahipleri Ağı](https://graphcommons.com/graphs/09426282-c311-4b39-be2c-1bd4f93b5771)
 
