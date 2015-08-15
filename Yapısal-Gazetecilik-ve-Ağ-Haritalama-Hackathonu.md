@@ -95,6 +95,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 #### İnternet ve İfade Özgürlüğü
 - Mentörler
     - Aslı Telli Aydemir
+    - Işık Mater
     - Ahmet Sabancı
 - Kaynaklar
     - https://alternatifbilisim.org
@@ -104,6 +105,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 #### Meclis ve Kanunlar
 - Mentörler
     - Özlem Zıngıl
+    - Esra Gürakar
 - Kaynaklar
     - https://tbmm.gov.tr
 
