@@ -171,6 +171,14 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - http://www.lambdaistanbul.org
     - http://bianet.org/bianet/lgbti
 
+#### Militarizm ve polis şiddeti
+- Mentörler
+    - Kerem Çiftçioğlu
+- Veri kaynakları
+    - http://www.askerhaklari.com
+    - http://bianet.org/bianet/militarizm
+    - [Vicdani Ret Derneği](http://vicdaniret.org/)
+
 #### Göçmen hakları
 
 #### Azınlıklar
@@ -179,14 +187,6 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 
 #### Sağlık
 
-#### Militarizm ve polis şiddeti
-- Mentörler 
-    - Kerem Çiftçioğlu
-- Veri kaynakları
-    - http://www.askerhaklari.com
-    - http://bianet.org/bianet/militarizm
-    - [Vicdani Ret Derneği](http://vicdaniret.org/)
-    
 #### Dış ilişkiler
 
 #### Genel
