@@ -8,7 +8,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli bilgiler mevc
 
 "Yapısal gazetecilik" ile veri gazeteciliği birbirine yakın gözükse de temelden farklı pratikler. Veri gazeteciliği derlenmiş verilerden analiz ve görselleştirme ile anlam ve haber çıkarmayı amaçlarken, yapısal gazetecilik düz yazıyı ya da araştırma sonuçlarını bir veri yapısına sokarak yeniden kullanım sağlamayı amaçlar.
 
-*Yapısal Gazetecilik ve Ağ Haritalama Hackathonu* gazetecilik ve sivil toplum alanında kritik konulara dair verilerin modellenmesini ve bilgisayar programları ile türlü kaynaklardan yığın veri halinde derlenerek ilişki haritalarının çıkarılmasını amaçlar. "Eli kod tutan" kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve analizi konusunda bilgi ve becerilerini geliştirirken diğer yanda alanında uzman mentörlerin desteğiyle tekrar tekrar kullanılabilir araçlar üretecekler.
+*Yapısal Gazetecilik ve Ağ Haritalama Hackathonu* gazetecilik ve sivil toplum alanında kritik konulara dair verilerin modellenmesini ve bilgisayar programları ile türlü kaynaklardan yığın veri halinde derlenerek ilişki haritalarının çıkarılmasını amaçlamaktadır. "Eli kod tutan" kişilerden oluşacak katılımcılar bir yanda ağ haritalama ve analizi konusunda bilgi ve becerilerini geliştirirken diğer yanda alanında uzman mentörlerin desteğiyle tekrar tekrar kullanılabilir araçlar üretecekler.
 
 Çalışma üç aşamada gerçekleşecek:
 
