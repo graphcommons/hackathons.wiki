@@ -68,7 +68,7 @@ Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTM
 
 Lütfen siz de bildiklerinizi bulduklarınızı ekleyin.
 
-#### Ekoloji / Kent Hakkı
+#### Ekoloji ve Kent Hakkı
 - Mentörler
     - Elif İnce
     - Yaşar Adanalı
