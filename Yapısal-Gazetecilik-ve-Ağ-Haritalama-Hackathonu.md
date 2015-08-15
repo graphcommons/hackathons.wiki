@@ -20,7 +20,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli bilgiler mevc
 
 **Kimler katılmalı?**
 
-Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başka türlerde), yetenekleriyle yaratıcı ve eleştirel uygulamalar geliştirmek isteyenler, ve özellikle gazetecilik ve sivil toplum alanına ilgi gösterenler.
+Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başka türlerde), yetenekleriyle yaratıcı ve eleştirel uygulamalar geliştirmek isteyenler, ve özellikle hak odaklı gazetecilik ve sivil toplum alanına ilgi gösterenler.
 
 **Katılımcılar nasıl faydalanacak?**
 
