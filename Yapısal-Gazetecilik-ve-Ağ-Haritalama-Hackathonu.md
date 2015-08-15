@@ -56,17 +56,18 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
     - Araç geliştirme
 
 #### İkinci Gün
+- 09:30 - 10:00 Checkin & kahve
 - 10:00 - 11:00 Prototiplerin gözden geçirilmesi ve geribildirim
 - 11:00 - 16:00 İyileştirme Çalışmaları (yemek mekanda)
 - 17:00 - 19:00 Sunumlar (herkese açık)
 
 ## Muhtemel Alanlar, Mentörler, Veri Kaynakları
 
-Her alan için o konuda çalışma yürütmekte olan bir veya daha fazla uzman mentor olacaktır. Hangi aktörler önemli, ne gibi özelliklerine bakılmalı, hangi ilişkiler kritik bu konularda modelleme yaparken yardımcı olacaklar.
+Her alan için konusunda uzman mentörler olacak. İlgili konuda hangi aktörler önemli, hangi özelliklerine bakmalı, hangi ilişkiler daha kritik, bu konularda modelleme yaparken yardımcı olacaklar.
 
-Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTML tablo, wiki sayfası vb), ya da tam yapısal (API, veritabanı vb) olabilir. Düz metinler ve yarı yapısal kaynaklar scrape edilebilir, APIler ve açık veritabanları programatik olarak sorgulanabilir ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir.
+Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTML tablo, wiki sayfası vb), ya da tam yapısal (API, veritabanı vb) olabilir. Düz metinler ve yarı yapısal kaynaklar "[scrape](https://en.wikipedia.org/wiki/Web_scraping)" edilebilir, APIler ve açık veritabanları programatik olarak sorgulanabilir ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir.
 
-Lütfen siz de bildiklerinizi bulduklarınızı ekleyin.
+Lütfen siz de konulara göre bildiğiniz veri kaynakları  önerinizi **workshop@graphcommons.com** adresine gönderebilirsiniz.
 
 #### Ekoloji ve Kent Hakkı
 - Mentörler
