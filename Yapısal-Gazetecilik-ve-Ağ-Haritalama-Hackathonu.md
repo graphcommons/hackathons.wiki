@@ -173,6 +173,7 @@ Lütfen siz de konulara göre bildiğiniz veri kaynakları  önerinizi **worksho
 Yaygın kullanılan yayın platformlarında biriken içerikten haritalanmak üzere yapısal veri çıkarma araçları. Siz de bildiğiniz kullandığınız yayın platformlarını ekleyebilirsiniz.
 
 - [Wordpress Plugin Development](https://codex.wordpress.org/Writing_a_Plugin)
+- [Drupal API](https://www.drupal.org/developing/api)
 - RSS Beslemeleri
 - [Twitter API](https://dev.twitter.com/overview/documentation)
 - [Facebook Social Graph API](https://developers.facebook.com/docs/graph-api)
