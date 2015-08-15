@@ -2,6 +2,9 @@
 
 ## Ağlarımızı örüyoruz!
 
+Hackathon 12-13 Eylül 2015, haftasonu iki tam gün.
+Mekan yakında duyrulacak.
+
 Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar ve basın bildirileri genellikle düz yazı olarak üretilyor, ve yayınlandıktan kısa bir süre sonra değerleri oldukça azalabiliyor, tekrar tekrar kullanımı ise mümkün olamıyor.
 
 Halbuki yazılanların içinde gömülü çok detaylı ve değerli bilgiler mevcut. Bu gömülü bilgiler yapısallaştırılarak yeniden kullanılabilen veri parçacıklarına dönüştürülebilir. Böylece bilgiler hem farklı bağlamlarla yeniden ilişkilendirilebilir, hem de daha sonra bu verilerle karşılaşanlar için birer referans kaynağı oluşturur. Bu şekilde bir üretim yapmanın bir yolu ise “ilişki haritalama” ya da "ağ haritalama" pratiğinden geçmekte.
@@ -30,12 +33,8 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 - Programlama yeteneklerini sivil toplum alanında etkin kullanma,
 - Bu konularla ilgilenen diğer programcılarla ve mentörlerle tanışma imkanı.
 
-**Katılım için başvuru formu**
-https://docs.google.com/forms/d/1hs11dAkdyhzZny5y8R1XV8ou5YvfEtai0USCXBjDGV8/viewform
-
-**Muhtemel tarih:** 12-13 Eylül 2015
-
-**Mekan:** Henüz belirlenmedi.
+**[Katılmak başvuru formu için tıklayın](https://docs.google.com/forms/d/1hs11dAkdyhzZny5y8R1XV8ou5YvfEtai0USCXBjDGV8/viewform
+)**
 
 ## Hackathon Programı
 
@@ -176,11 +175,11 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 
 #### Azınlıklar
 
-#### Polis şiddeti
+#### Eğitim
 
 #### Sağlık
 
-#### Eğitim
+#### Polis şiddeti
 
 #### Dış ilişkiler
 
