@@ -92,6 +92,8 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - http://mulksuzlestirme.org
     - http://www.direncevre.org
     - http://www.karaatlas.org
+    - http://bianet.org/bianet/cevre
+    - http://bianet.org/bianet/kent
 
 #### İnternet ve İfade Özgürlüğü
 - Mentörler
@@ -103,6 +105,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - [Internet Ungovernance Forum](https://iuf.alternatifbilisim.org)
     - http://privacy.cyber-rights.org.tr
     - http://engelliweb.com
+    - http://bianet.org/bianet/ifade-ozgurlugu
 
 #### Meclis ve Kanunlar
 - Mentörler
@@ -147,7 +150,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - [Türkiye'de engelli hakları](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_engelli_haklar%C4%B1)
     - http://www.engelliler.biz
 
-#### Kadına şiddet
+#### Kadına hakları
 - Mentörler
     - İdil Elveriş
 - Kaynaklar
@@ -156,14 +159,15 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - https://bianet.org/konu/cetele
     - http://www.cinsomedya.org/
     - http://www.5harfliler.com/
+    - http://bianet.org/bianet/kadin
 
-
-#### LGBTİ ayrımcılığı
+#### LGBTİ hakları
 - Mentörler
     - Çiçek Tahaoğlu
 - Kaynaklar
     - [Türkiye'de LGBT hakları](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_LGBT_haklar%C4%B1)
     - http://www.lambdaistanbul.org
+    - http://bianet.org/bianet/lgbti
 
 #### Göçmen sorunları
 
