@@ -26,7 +26,7 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 
 - Yığın veri ("big data") ile çalışma becerilerini geliştirme,
 - Ağ haritalama, okuma, ve analizini öğrenme,
-- İlişkisel düşünme ve bilgi mimarisi yeteneklerini iyileştirme,
+- Bilgi mimarisi ve ilişkisel düşünme yeteneklerini iyileştirme,
 - Programlama yeteneklerini sivil toplum alanında etkin kullanma,
 - Bu konularla ilgilenen diğer programcılarla ve mentörlerle tanışma imkanı.
 
@@ -72,7 +72,7 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 
 ## Alanlar, Mentörler, Veri Kaynakları
 
-Her alan için konusunda uzman mentörler olacak. İlgili konuda hangi aktörler önemli, hangi özelliklerine bakmalı, hangi ilişkiler daha kritik, bu konularda modelleme yaparken yardımcı olacaklar.
+Her alan için konusunda uzman mentörler olacak, muhtemel kişiler aşağıda listelenmiştir. İlgili konuda hangi aktörler önemli, hangi özelliklerine bakmalı, hangi ilişkiler daha kritik, bu konularda modelleme yaparken yardımcı olacaklar.
 
 Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTML tablo, wiki sayfası vb), ya da tam yapısal (API, veritabanı vb) olabilir. Düz metinler ve yarı yapısal kaynaklar "[scrape](https://en.wikipedia.org/wiki/Web_scraping)" edilebilir, APIler ve açık veritabanları programatik olarak sorgulanabilir ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir.
 
