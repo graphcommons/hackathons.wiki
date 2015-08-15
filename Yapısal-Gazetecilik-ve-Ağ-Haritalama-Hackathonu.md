@@ -179,8 +179,14 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 
 #### Sağlık
 
-#### Polis şiddeti
-
+#### Militarizm ve polis şiddeti
+- Mentörler 
+    - Kerem Çiftçioğlu
+- Veri kaynakları
+    - http://www.askerhaklari.com
+    - http://bianet.org/bianet/militarizm
+    - [Vicdani Ret Derneği](http://vicdaniret.org/)
+    
 #### Dış ilişkiler
 
 #### Genel
