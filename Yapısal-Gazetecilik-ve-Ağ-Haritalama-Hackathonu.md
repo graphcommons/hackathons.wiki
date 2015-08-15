@@ -20,17 +20,17 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli bilgiler mevc
 
 **Kimler katılmalı?**
 
-Bilgisayar programlaması yapabilen (backend, frontend, ya da analist), yetenekleriyle yaratıcı ve eleştirel uygulamalar geliştirmek isteyenler, ve özellikle gazetecilik ve sivil toplum alanına ilgi gösterenler.
+Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başka türlerde), yetenekleriyle yaratıcı ve eleştirel uygulamalar geliştirmek isteyenler, ve özellikle gazetecilik ve sivil toplum alanına ilgi gösterenler.
 
 **Katılımcılar nasıl faydalanacak, neler öğrenecek?**
 
-- Yığın veri ("big data") ile uğraşma becerilerini geliştirme,
-- İlişkisel düşünme ve bilgi mimarisi yeteneklerini iyileştirme,
+- Yığın veri ("big data") ile çalışma becerilerini geliştirme,
 - Ağ haritalama, okuma, ve analizini öğrenme,
+- İlişkisel düşünme ve bilgi mimarisi yeteneklerini iyileştirme,
 - Programlama yeteneklerini sivil toplum alanında etkin kullanma,
 - Bu konularla ilgilenen diğer programcılarla ve mentörlerle tanışma imkanı.
 
-**Katılmak için başvuru formu (düğme eklenecek):**
+**Katılmak için başvuru formu (form eklenecek):**
 - Programlama becerileriniz
 - İlgilendiğiniz konular
 - Takım olarak katılıyorsanız kaç kişisiniz?
