@@ -70,7 +70,7 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 
 17:00 - 19:00 Sunumlar (herkese açık)
 
-## Muhtemel Alanlar, Mentörler, Veri Kaynakları
+## Alanlar, Mentörler, Veri Kaynakları
 
 Her alan için konusunda uzman mentörler olacak. İlgili konuda hangi aktörler önemli, hangi özelliklerine bakmalı, hangi ilişkiler daha kritik, bu konularda modelleme yaparken yardımcı olacaklar.
 
