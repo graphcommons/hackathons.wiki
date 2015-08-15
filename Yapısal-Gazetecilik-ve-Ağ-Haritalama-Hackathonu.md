@@ -60,87 +60,102 @@ Bilgisayar programlaması yapabilen, yetenekleriyle yaratıcı ve eleştirel uyg
 - 11:00 - 16:00 İyileştirme Çalışmaları (yemek mekanda)
 - 17:00 - 19:00 Sunumlar
 
-## Muhtemel Alanlar ve Mentörler
+## Muhtemel Alanlar, Mentörler, Veri Kaynakları
 
-Aşağıdaki konular siyasa yapımı, şeffaflık / yolsuzluk, ayrımcılık, tekelcilik gibi akslarda ele alınabilir. Her konu için bir ya da daha fazla mentor olacaktır.
+Her alan için o konuda çalışma yürütmekte olan bir veya daha fazla uzman mentor olacaktır. Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTML tablo, wiki sayfası vb), ya da tam yapısal (API, veritabanı vb) olabilir. Düz metinler ve yarı yapısal kaynaklar scrape edilebilir, APIler ve açık veritabanları programatik olarak sorgulanabilir ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir.
 
-- **Ekoloji / Kent Hakkı**
+Lütfen siz de bildiklerinizi bulduklarınızı ekleyin.
+
+#### Ekoloji / Kent Hakkı
+- Mentörler
     - Elif İnce
     - Yaşar Adanalı
     - imece
+- Kaynaklar
+    - http://www.toplumunsehircilikhareketi.org
+    - http://www.ekolojikolektifi.org
+    - https://mutlukent.wordpress.com
+    - http://www.kuzeyormanlari.org
+    - http://mulksuzlestirme.org
+    - http://www.direncevre.org
+    - http://www.karaatlas.org
 
-- **İnternet ve İfade Özgürlüğü**
+#### İnternet ve İfade Özgürlüğü
+- Mentörler
     - Alternatif Bilişim
     - Aslı Telli
     - Ahmet Sabanci, Jiyan
+- Kaynaklar
+    - http://privacy.cyber-rights.org.tr
+    - http://engelliweb.com
 
-- **Meclis / Kanunlar**
+#### Meclis ve Kanunlar
+- Mentörler
     - Özlem Zıngıl
+- Kaynaklar
+    - https://tbmm.gov.tr
 
-- **Bölgesel Kamu Politikaları ve Yatırımları**
+#### Bölgesel Kamu Politikaları ve Yatırımları
+- Mentörler
     - Emel Kurma
- 
-- **Tekelcilik, Yolsuzluk, Şeffaflık**
+- Kaynaklar
+    - http://yereldemokrasi.net
+
+#### Tekelcilik, Yolsuzluk, Şeffaflık
+- Mentörler
     - Mustafa Sönmez
     - Esra Gürakar
     - Özlem Zıngıl
+- Kaynaklar
 
-- **Medya sahipliği**
+#### Medya sahipliği
+- Mentörler
     - Murat İnceoglu
     - Ceren Sözeri
+- Kaynaklar
 
-- **İş Cinayetleri**
+#### İş Cinayetleri
+- Mentörler
     - Aslı Odman
-
-- **Engelli hakları**
+- Kaynaklar
+    - http://guvenlicalisma.org
+    - [Yangın Kulesi](http://guvenlicalisma.org/index.php?option=com_content&view=category&id=142:yangin-kulesi&Itemid=229)
+    
+#### Engelli hakları
+- Mentörler
     - Nilay Vardar
+- Kaynaklar
 
-- **Kadına şiddet**
+#### Kadına şiddet
+- Mentörler
     - İdil Elveriş
-
-- **LGBTİ ayrımcılığı**
-    - Çiçek Tahaoğlu
-
-- **Göçmen sorunları**
-
-- **Azınlıklar**
-
-- **Polis şiddeti**
-
-- **Sağlık**
-
-- **Eğitim**
-
-- **Dış ilişkiler**
-
-- ...
-
-
-## Veri Kaynakları
-
-Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTML tablo, wiki sayfası vb), ya da tam yapısal (API, veritabanı vb) olabilir. Düz metinler ve yarı yapısal kaynaklar scrape edilebilir, APIler ve açık veritabanları programatik olarak sorgulanabilir ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir.
-
-Çeşitli alanlara göre bulduğumuz veri kaynakları şöyle, siz de bildiklerinizi bulduklarınızı ekleyebilirsiniz.
-
-- **Kadına şiddet**
+- Kaynaklar
     - http://www.anitsayac.com/
     - https://twitter.com/search?q=%23sendeanlat&src=tyah
     - https://bianet.org/konu/cetele
     - http://www.cinsomedya.org/
     - http://www.5harfliler.com/
 
-- **İnternet ve İfade Özgürlüğü**
-    - http://privacy.cyber-rights.org.tr
-    - http://engelliweb.com
 
-- **Meclis diplomasisi ve Kanunlar**
-    - https://tbmm.gov.tr
+#### LGBTİ ayrımcılığı
+- Mentörler
+    - Çiçek Tahaoğlu
+- Kaynaklar
 
-- **İş Cinayetleri**
-    - http://guvenlicalisma.org
-    - [Yangın Kulesi](http://guvenlicalisma.org/index.php?option=com_content&view=category&id=142:yangin-kulesi&Itemid=229)
+#### Göçmen sorunları
 
-- **Genel**
+#### Azınlıklar
+
+#### Polis şiddeti
+
+#### Sağlık
+
+#### Eğitim
+
+#### Dış ilişkiler
+
+#### Genel
+-  Veri Kaynakları
     - https://tr.wikipedia.org/
     - https://www.wikidata.org
     - http://www.tuik.gov.tr/
