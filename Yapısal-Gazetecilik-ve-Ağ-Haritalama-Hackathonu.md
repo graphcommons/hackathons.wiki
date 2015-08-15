@@ -43,7 +43,8 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 ## Hackathon Programı
 
 #### Birinci gün
-09:30 - 10:00 Checkin & kahve
+
+09:30 - 10:00 Kayıt & kahve
 
 10:00 - 10:45 Giriş
 - Yapısal gazetecilik nedir? (10dk)
@@ -60,7 +61,8 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 - Araç geliştirme (4 saat)
 
 #### İkinci Gün
-09:30 - 10:00 Checkin & kahve
+
+09:30 - 10:00 Kahve
 
 10:00 - 11:00 Prototiplerin gözden geçirilmesi ve geribildirim
 
