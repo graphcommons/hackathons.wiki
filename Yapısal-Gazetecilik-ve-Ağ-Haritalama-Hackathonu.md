@@ -105,7 +105,7 @@ Aşağıdaki konular siyasa yapımı, şeffaflık / yolsuzluk, ayrımcılık, te
 
 - **Azınlıklar**
 
-- **Polis siddeti**
+- **Polis şiddeti**
 
 - **Sağlık**
 
