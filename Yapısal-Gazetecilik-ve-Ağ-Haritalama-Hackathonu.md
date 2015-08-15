@@ -135,6 +135,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - Murat İnceoglu
 - Kaynaklar
     - [Türkiye Medya Sahipleri Ağı](https://graphcommons.com/graphs/09426282-c311-4b39-be2c-1bd4f93b5771)
+    - http://bianet.org/bianet/medya
 
 #### İş Cinayetleri
 - Mentörler
