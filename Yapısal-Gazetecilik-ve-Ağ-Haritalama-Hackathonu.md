@@ -171,7 +171,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - http://www.lambdaistanbul.org
     - http://bianet.org/bianet/lgbti
 
-#### Militarizm ve polis şiddeti
+#### Militarizm
 - Mentörler
     - Kerem Çiftçioğlu
 - Veri kaynakları
