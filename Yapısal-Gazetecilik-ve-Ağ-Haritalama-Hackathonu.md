@@ -67,7 +67,7 @@ Her alan için konusunda uzman mentörler olacak. İlgili konuda hangi aktörler
 
 Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTML tablo, wiki sayfası vb), ya da tam yapısal (API, veritabanı vb) olabilir. Düz metinler ve yarı yapısal kaynaklar "[scrape](https://en.wikipedia.org/wiki/Web_scraping)" edilebilir, APIler ve açık veritabanları programatik olarak sorgulanabilir ya da varsa Excel/Spreadsheet'ten dönüştürlerek derlenebilir.
 
-Lütfen siz de konulara göre bildiğiniz veri kaynakları  önerinizi **workshop@graphcommons.com** adresine gönderebilirsiniz.
+Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@graphcommons.com** adresine gönderebilirsiniz.
 
 #### Ekoloji ve Kent Hakkı
 - Mentörler
@@ -85,10 +85,10 @@ Lütfen siz de konulara göre bildiğiniz veri kaynakları  önerinizi **worksho
 
 #### İnternet ve İfade Özgürlüğü
 - Mentörler
-    - Alternatif Bilişim
-    - Aslı Telli
-    - Ahmet Sabanci, Jiyan
+    - Aslı Telli Aydemir
+    - Ahmet Sabancı
 - Kaynaklar
+    - https://alternatifbilisim.org
     - http://privacy.cyber-rights.org.tr
     - http://engelliweb.com
 
@@ -110,13 +110,16 @@ Lütfen siz de konulara göre bildiğiniz veri kaynakları  önerinizi **worksho
     - Esra Gürakar
     - Özlem Zıngıl
 - Kaynaklar
+    - Hazine Müsteşarlığı Merkezi Finans ve İhale http://www.cfcu.gov.tr
+    - http://mulksuzlestirme.org
 
 #### Medya sahipliği
 - Mentörler
     - Murat İnceoglu
     - Ceren Sözeri
 - Kaynaklar
-
+    - [Türkiye Medya Sahipleri Ağı](https://graphcommons.com/graphs/09426282-c311-4b39-be2c-1bd4f93b5771)
+    
 #### İş Cinayetleri
 - Mentörler
     - Aslı Odman
@@ -128,7 +131,9 @@ Lütfen siz de konulara göre bildiğiniz veri kaynakları  önerinizi **worksho
 - Mentörler
     - Nilay Vardar
 - Kaynaklar
-
+    - [Türkiye'de engelli hakları](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_engelli_haklar%C4%B1) 
+    - http://www.engelliler.biz
+    
 #### Kadına şiddet
 - Mentörler
     - İdil Elveriş
@@ -144,6 +149,8 @@ Lütfen siz de konulara göre bildiğiniz veri kaynakları  önerinizi **worksho
 - Mentörler
     - Çiçek Tahaoğlu
 - Kaynaklar
+    - [Türkiye'de LGBT hakları](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_LGBT_haklar%C4%B1)
+    - http://www.lambdaistanbul.org
 
 #### Göçmen sorunları
 
