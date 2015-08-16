@@ -183,6 +183,11 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - [Vicdani Ret Derneği](http://vicdaniret.org/)
 
 #### Göçmen hakları
+- Veri kaynakları
+    - http://gocmendayanisma.org
+    - http://www.multeci.net
+    - [Avrupa ve Çevresi Göçmen Kampı Haritaları, 2005-2009, Migreurop](http://dugumkume.org/avrupa-ve-cevresi-gocmen-kampi-haritalari-2005-2009-migreurop/)
+    - [Migreurop Network](http://www.migreurop.org/article643.html?lang=en)
 
 #### Azınlıklar
 
