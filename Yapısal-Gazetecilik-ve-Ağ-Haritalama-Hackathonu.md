@@ -187,8 +187,6 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 
 #### Sağlık
 
-#### Dış ilişkiler
-
 #### Genel
 -  Veri Kaynakları
     - https://tr.wikipedia.org/
