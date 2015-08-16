@@ -123,6 +123,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - Özlem Zıngıl
 - Kaynaklar
     - Hazine Müsteşarlığı Merkezi Finans ve İhale http://www.cfcu.gov.tr
+    - [Bilgi Edinme Hakkı Kanunu](https://tr.wikipedia.org/wiki/Bilgi_Edinme_Hakk%C4%B1_Kanunu)
     - http://mulksuzlestirme.org
 
 #### Medya sahipliği
