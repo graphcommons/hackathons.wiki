@@ -109,6 +109,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - Esra Gürakar
 - Kaynaklar
     - https://tbmm.gov.tr
+    - [TBMM Soru Önergeleri Sorgulama](https://www.tbmm.gov.tr/develop/owa/yazili_sozlu_soru_sd.sorgu_baslangic)
 
 #### Bölgesel Kamu Politikaları ve Yatırımları
 - Mentörler
