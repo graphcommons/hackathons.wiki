@@ -34,7 +34,7 @@ Bilgisayar programlaması yapabilen (backend, frontend, veri analiz, ya da başk
 - Bu konularla ilgilenen diğer programcılarla ve mentörlerle tanışma imkanı.
 
 #### [Katılım başvuru formu için tıklayın](https://docs.google.com/forms/d/1hs11dAkdyhzZny5y8R1XV8ou5YvfEtai0USCXBjDGV8/viewform)
-
+Katılım ücretsizdir. Yer sınırımız olduğundan formu doldurduktan sonra katılımınız hakkında bilgi verilecek.
 
 ## Hackathon Programı
 
@@ -155,6 +155,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 #### Kadın hakları
 - Mentörler
     - İdil Elveriş
+    - Çiçek Tahaoğlu
 - Kaynaklar
     - http://www.anitsayac.com/
     - https://twitter.com/search?q=%23sendeanlat&src=tyah
@@ -187,6 +188,8 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 
 #### Sağlık
 
+#### Dış ilişkiler
+
 #### Genel
 -  Veri Kaynakları
     - https://tr.wikipedia.org/
@@ -209,8 +212,8 @@ Yaygın kullanılan yayın platformlarında biriken içerikten haritalanmak üze
 - [Facebook Social Graph API](https://developers.facebook.com/docs/graph-api)
 
 ## Muhtemel çalışma çıktıları
-- Wordpress pluginler
-- API'den haritaya çeviren uygulamalar
+- Wordpress, Drupal gibi platformlar için pluginler
+- APIlerden haritaya çeviren uygulamalar
 - Canonical scrape uygulamaları
 - Kütüphaneler
 
