@@ -77,7 +77,6 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 #### Ekoloji ve Kent Hakkı
 - Mentörler
     - Elif İnce
-    - Nilay Vardar
     - Yaşar Adanalı
     - imece
 - Kaynaklar
