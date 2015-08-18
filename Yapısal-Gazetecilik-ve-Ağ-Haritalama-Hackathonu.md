@@ -179,6 +179,8 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - Kerem Çiftçioğlu
 - Veri kaynakları
     - http://www.askerhaklari.com
+    - http://www.zorlakaybetmeler.org
+    - http://hakikatadalethafiza.org
     - http://bianet.org/bianet/militarizm
     - [Vicdani Ret Derneği](http://vicdaniret.org/)
 
