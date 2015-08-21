@@ -130,6 +130,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 - Mentörler
     - Ceren Sözeri
     - Murat İnceoglu
+    - Defne Özonur
 - Kaynaklar
     - [Türkiye Medya Sahipleri Ağı](https://graphcommons.com/graphs/09426282-c311-4b39-be2c-1bd4f93b5771)
     - http://bianet.org/bianet/medya
@@ -175,6 +176,15 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - [Eğitim Reformu Girişimi](http://erg.sabanciuniv.edu/en)
     - [Yüksek Eğitim Endüstriyel Kompleksi](burak-arikan.com/ozeluniversiteler)
 
+#### Göçmen hakları
+- Mentörler
+    - Özge Aktaş Mazman
+- Veri kaynakları
+    - http://gocmendayanisma.org
+    - http://www.multeci.net
+    - [Avrupa ve Çevresi Göçmen Kampı Haritaları, 2005-2009, Migreurop](http://dugumkume.org/avrupa-ve-cevresi-gocmen-kampi-haritalari-2005-2009-migreurop/)
+    - [Migreurop Network](http://www.migreurop.org/article643.html?lang=en)
+
 #### Militarizm
 - Mentörler
     - Kerem Çiftçioğlu
@@ -184,13 +194,6 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - http://hakikatadalethafiza.org
     - http://bianet.org/bianet/militarizm
     - [Vicdani Ret Derneği](http://vicdaniret.org/)
-
-#### Göçmen hakları
-- Veri kaynakları
-    - http://gocmendayanisma.org
-    - http://www.multeci.net
-    - [Avrupa ve Çevresi Göçmen Kampı Haritaları, 2005-2009, Migreurop](http://dugumkume.org/avrupa-ve-cevresi-gocmen-kampi-haritalari-2005-2009-migreurop/)
-    - [Migreurop Network](http://www.migreurop.org/article643.html?lang=en)
 
 #### Engelli hakları
 - Kaynaklar
