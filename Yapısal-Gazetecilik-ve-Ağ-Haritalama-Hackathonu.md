@@ -3,7 +3,7 @@
 ## Ağlarımızı örüyoruz!
 
 **Hackathon 12-13 Eylül 2015, haftasonu iki tam gün.
-Yeri yakında duyrulacak.**
+TMMOB Mimarlar Odası, Karaköy, İstanbul**
 
 Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar ve basın bildirileri genellikle düz yazı olarak üretilyor, ve yayınlandıktan kısa bir süre sonra değerleri oldukça azalabiliyor, tekrar tekrar kullanımı ise mümkün olamıyor.
 
@@ -146,17 +146,11 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - http://guvenlicalisma.org
     - [Yangın Kulesi](http://guvenlicalisma.org/index.php?option=com_content&view=category&id=142:yangin-kulesi&Itemid=229)
 
-#### Engelli hakları
-- Mentörler
-    - Nilay Vardar
-- Kaynaklar
-    - [Türkiye'de engelli hakları](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_engelli_haklar%C4%B1)
-    - http://www.engelliler.biz
-
 #### Kadın hakları
 - Mentörler
     - İdil Elveriş
     - Çiçek Tahaoğlu
+    - Burcu Karakaş
 - Kaynaklar
     - http://www.anitsayac.com/
     - https://twitter.com/search?q=%23sendeanlat&src=tyah
@@ -168,10 +162,18 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 #### LGBTİ hakları
 - Mentörler
     - Çiçek Tahaoğlu
+    - Burcu Karakaş
 - Kaynaklar
     - [Türkiye'de LGBT hakları](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_LGBT_haklar%C4%B1)
     - http://www.lambdaistanbul.org
     - http://bianet.org/bianet/lgbti
+
+#### Eğitim Reformu
+- Mentörler
+    - Batuhan Aydagül
+- Kaynaklar
+    - [Eğitim Reformu Girişimi](http://erg.sabanciuniv.edu/en)
+    - [Yüksek Eğitim Endüstriyel Kompleksi](burak-arikan.com/ozeluniversiteler)
 
 #### Militarizm
 - Mentörler
@@ -190,9 +192,12 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - [Avrupa ve Çevresi Göçmen Kampı Haritaları, 2005-2009, Migreurop](http://dugumkume.org/avrupa-ve-cevresi-gocmen-kampi-haritalari-2005-2009-migreurop/)
     - [Migreurop Network](http://www.migreurop.org/article643.html?lang=en)
 
-#### Azınlıklar
+#### Engelli hakları
+- Kaynaklar
+    - [Türkiye'de engelli hakları](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_engelli_haklar%C4%B1)
+    - http://www.engelliler.biz
 
-#### Eğitim
+#### Azınlıklar
 
 #### Sağlık
 
