@@ -2,7 +2,7 @@
 
 ## Ağlarımızı örüyoruz!
 
-**Hackathon 12-13 Eylül 2015, haftasonu iki tam gün.**
+**Hackathon 12-13 Eylül 2015, haftasonu iki tam gün.**<br>
 **TMMOB Mimarlar Odası, Karaköy, İstanbul**
 
 Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar ve basın bildirileri genellikle düz yazı olarak üretilyor, ve yayınlandıktan kısa bir süre sonra değerleri oldukça azalabiliyor, tekrar tekrar kullanımı ise mümkün olamıyor.
