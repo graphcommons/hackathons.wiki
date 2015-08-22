@@ -6,7 +6,7 @@
 <br>
 **TMMOB Mimarlar Odası, Karaköy, İstanbul**
 
-- [Katılım]()
+- [Katılım](#katilim)
 - [Program]()
 - [Konular, Mentörler, Kaynaklar]()
 - [İletişim]()
@@ -27,6 +27,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli bilgiler mevc
 
 **3. Haritalama** – *Veri derleme araçları* ile oluşturulan veriler **[Graph Commons](https://graphcommons.com)** platformuna aktarılarak interaktif ağ haritaları yaratılacak. Yapılan haritalar okumaya ve analize tabi tutulacak, tartışılacak ve platform üzerinde yayınlanacak.
 
+<a name="katilim"></a>
 ## Katılım
 
 #### Kimler katılmalı?
