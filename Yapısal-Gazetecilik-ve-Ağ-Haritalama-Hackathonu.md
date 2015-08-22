@@ -1,11 +1,3 @@
----
-layout: post
-title: Yapısal Gazetecilik ve Ağ Haritalama Hackathonu
-description: 12-13 Eylül 2015'de, TMMOB Mimarlar Odası'nda Yapısal Gazetecilik ve Ağ Haritalama Hackathonu yapılıyor.
-place: TMMOB Mimarlar Odası, Karaköy, İstanbul
-scheduled_date: 12-13 Eylül 2015
----
-
 <img style="float:right; width: 200px" src="http://blog.graphcommons.com/wp-content/uploads/2014/12/graphcommons-collaborative-mapping.png">
 
 ## Ağlarımızı örüyoruz!
