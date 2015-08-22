@@ -143,7 +143,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - [Bilgi Edinme Hakkı Kanunu](https://tr.wikipedia.org/wiki/Bilgi_Edinme_Hakk%C4%B1_Kanunu)
     - http://mulksuzlestirme.org
 
-### Medya sahipliği
+### Medya Sahipliği
 - Mentörler
     - Ceren Sözeri
     - Murat İnceoglu
@@ -243,7 +243,7 @@ Yaygın kullanılan yayın platformlarında oluşturulan içerikleri haritaland�
 
 <a name="iletisim"></a>
 
-## Hackathon iletişim
+## Hackathon İletişim
 
 #### Katılımcılar için koordinasyon
 - https://github.com/graphcommons/hackathons
