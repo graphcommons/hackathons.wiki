@@ -7,9 +7,9 @@
 **TMMOB Mimarlar Odası, Karaköy, İstanbul**
 
 - [Katılım](#katilim)
-- [Program]()
-- [Konular, Mentörler, Kaynaklar]()
-- [İletişim]()
+- [Program](#program)
+- [Konular, Mentörler, Kaynaklar](#konular-mentorler-kaynaklar)
+- [İletişim](#iletisim)
 
 Gazetecilikte haberler ya da sivil toplum çalışmalarında raporlar ve basın bildirileri genellikle düz yazı olarak üretilyor, ve yayınlandıktan kısa bir süre sonra değerleri oldukça azalabiliyor, tekrar tekrar kullanımı ise mümkün olamıyor.
 
@@ -48,6 +48,8 @@ Katılım ücretsizdir. Yer sınırımız olduğundan formu doldurduktan sonra k
 
 ##### [Katılım Başvuru Formu](https://docs.google.com/forms/d/1hs11dAkdyhzZny5y8R1XV8ou5YvfEtai0USCXBjDGV8/viewform)
 
+<a name="program"></a>
+
 ## Hackathon Programı
 
 #### Birinci gün
@@ -78,7 +80,9 @@ Katılım ücretsizdir. Yer sınırımız olduğundan formu doldurduktan sonra k
 
 17:00 - 19:00 Sunumlar (herkese açık)
 
-## Alanlar, Mentörler, Veri Kaynakları
+<a name="konular-mentorler-kaynaklar"></a>
+
+## Konular, Mentörler, Veri Kaynakları
 
 Her alan için konusunda uzman mentörler olacak, muhtemel kişiler aşağıda listelenmiştir. İlgili konuda hangi aktörler önemli, hangi özelliklerine bakmalı, hangi ilişkiler daha kritik, bu konularda modelleme yaparken yardımcı olacaklar.
 
@@ -244,7 +248,13 @@ Yaygın kullanılan yayın platformlarında biriken içerikten haritalanmak üze
 - Canonical scrape uygulamaları
 - Kütüphaneler
 
-## Katılımcılar için koordinasyon / iletişim
-  - https://github.com/graphcommons/hackathons
-  - https://graphcommons.com
-  - Graph Commons Slack grubu
+<a name="iletisim"></a>
+## Hackathon iletişim
+
+### Katılımcılar için koordinasyon
+- https://github.com/graphcommons/hackathons
+- https://graphcommons.com
+- Graph Commons Slack grubu
+
+### Genel iletişim
+- https://graphcommons.com/contact
