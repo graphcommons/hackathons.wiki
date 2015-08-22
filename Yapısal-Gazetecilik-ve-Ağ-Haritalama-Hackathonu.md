@@ -1,3 +1,11 @@
+---
+layout: post
+title: Yapısal Gazetecilik ve Ağ Haritalama Hackathonu
+description: 12-13 Eylül 2015'de, TMMOB Mimarlar Odası'nda Yapısal Gazetecilik ve Ağ Haritalama Hackathonu yapılıyor.
+place: TMMOB Mimarlar Odası, Karaköy, İstanbul
+scheduled_date: 12-13 Eylül 2015
+---
+
 <img style="float:right; width: 200px" src="http://blog.graphcommons.com/wp-content/uploads/2014/12/graphcommons-collaborative-mapping.png">
 
 ## Ağlarımızı örüyoruz!
@@ -28,6 +36,7 @@ Halbuki yazılanların içinde gömülü çok detaylı ve değerli bilgiler mevc
 **3. Haritalama** – *Veri derleme araçları* ile oluşturulan veriler **[Graph Commons](https://graphcommons.com)** platformuna aktarılarak interaktif ağ haritaları yaratılacak. Yapılan haritalar okumaya ve analize tabi tutulacak, tartışılacak ve platform üzerinde yayınlanacak.
 
 <a name="katilim"></a>
+
 ## Katılım
 
 #### Kimler katılmalı?
@@ -234,7 +243,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
 
 ## Yayın platformlarından veri çıkarma
 
-Yaygın kullanılan yayın platformlarında biriken içerikten haritalanmak üzere yapısal veri çıkarma araçları. Siz de bildiğiniz kullandığınız yayın platformlarını ekleyebilirsiniz.
+Yaygın kullanılan yayın platformlarında oluşturulan içerikleri haritalandırmak üzere çıkararak yapısal veriye dönüştürme. Pluginler, APIlerden haritaya çeviren uygulamalar, canonical scrape uygulamaları, kütüphaneler geliştirilebilir.
 
 - [Wordpress Plugin Development](https://codex.wordpress.org/Writing_a_Plugin)
 - [Drupal API](https://www.drupal.org/developing/api)
@@ -242,13 +251,8 @@ Yaygın kullanılan yayın platformlarında biriken içerikten haritalanmak üze
 - [Twitter API](https://dev.twitter.com/overview/documentation)
 - [Facebook Social Graph API](https://developers.facebook.com/docs/graph-api)
 
-## Muhtemel çalışma çıktıları
-- Wordpress, Drupal gibi platformlar için pluginler
-- APIlerden haritaya çeviren uygulamalar
-- Canonical scrape uygulamaları
-- Kütüphaneler
-
 <a name="iletisim"></a>
+
 ## Hackathon iletişim
 
 ### Katılımcılar için koordinasyon
