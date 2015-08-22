@@ -91,7 +91,7 @@ Veri derlenebilecek kaynaklar düz metin (haber, rapor vb.), yarı yapısal (HTM
 
 Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@graphcommons.com** adresine gönderebilirsiniz.
 
-#### Ekoloji ve Kent Hakkı
+### Ekoloji ve Kent Hakkı
 - Mentörler
     - Elif İnce
     - Yaşar Adanalı
@@ -107,7 +107,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - http://bianet.org/bianet/cevre
     - http://bianet.org/bianet/kent
 
-#### İnternet ve İfade Özgürlüğü
+### İnternet ve İfade Özgürlüğü
 - Mentörler
     - Aslı Telli Aydemir
     - Işık Mater
@@ -119,7 +119,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - http://engelliweb.com
     - http://bianet.org/bianet/ifade-ozgurlugu
 
-#### Meclis ve Kanunlar
+### Meclis ve Kanunlar
 - Mentörler
     - Özlem Zıngıl
     - Esra Gürakar
@@ -127,13 +127,13 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - https://tbmm.gov.tr
     - [TBMM Soru Önergeleri Sorgulama](https://www.tbmm.gov.tr/develop/owa/yazili_sozlu_soru_sd.sorgu_baslangic)
 
-#### Bölgesel Kamu Politikaları ve Yatırımları
+### Bölgesel Kamu Politikaları ve Yatırımları
 - Mentörler
     - Emel Kurma
 - Kaynaklar
     - http://yereldemokrasi.net
 
-#### Tekelcilik, Yolsuzluk, Şeffaflık
+### Tekelcilik, Yolsuzluk, Şeffaflık
 - Mentörler
     - Mustafa Sönmez
     - Esra Gürakar
@@ -143,7 +143,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - [Bilgi Edinme Hakkı Kanunu](https://tr.wikipedia.org/wiki/Bilgi_Edinme_Hakk%C4%B1_Kanunu)
     - http://mulksuzlestirme.org
 
-#### Medya sahipliği
+### Medya sahipliği
 - Mentörler
     - Ceren Sözeri
     - Murat İnceoglu
@@ -157,14 +157,14 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - [RATEM Sektör Raporu, 2013](http://www.ratem.org/web/RATEM_Sektor_Raporu_2014.pdf)
     - [Medya temsilcileri Darbeleri Araştırma Komisyonu'na ne anlattı?](http://t24.com.tr/haber/tbmm-darbe-ve-muhtiralari-arastirma-komisyonu-tutanaklari,217339)
 
-#### İş Cinayetleri
+### İş Cinayetleri
 - Mentörler
     - Aslı Odman
 - Kaynaklar
     - http://guvenlicalisma.org
     - [Yangın Kulesi](http://guvenlicalisma.org/index.php?option=com_content&view=category&id=142:yangin-kulesi&Itemid=229)
 
-#### Kadın hakları
+### Kadın Hakları
 - Mentörler
     - İdil Elveriş
     - Çiçek Tahaoğlu
@@ -177,7 +177,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - http://www.5harfliler.com/
     - http://bianet.org/bianet/kadin
 
-#### LGBTİ hakları
+### LGBTİ Hakları
 - Mentörler
     - Çiçek Tahaoğlu
     - Burcu Karakaş
@@ -186,14 +186,14 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - http://www.lambdaistanbul.org
     - http://bianet.org/bianet/lgbti
 
-#### Eğitim Reformu
+### Eğitim Reformu
 - Mentörler
     - Batuhan Aydagül
 - Kaynaklar
     - [Eğitim Reformu Girişimi](http://erg.sabanciuniv.edu/en)
     - [Yüksek Eğitim Endüstriyel Kompleksi](burak-arikan.com/ozeluniversiteler)
 
-#### Göçmen hakları
+### Göçmen Hakları
 - Mentörler
     - Özge Aktaş Mazman
 - Veri kaynakları
@@ -202,7 +202,7 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - [Avrupa ve Çevresi Göçmen Kampı Haritaları, 2005-2009, Migreurop](http://dugumkume.org/avrupa-ve-cevresi-gocmen-kampi-haritalari-2005-2009-migreurop/)
     - [Migreurop Network](http://www.migreurop.org/article643.html?lang=en)
 
-#### Militarizm
+### Militarizm
 - Mentörler
     - Kerem Çiftçioğlu
 - Veri kaynakları
@@ -212,16 +212,12 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - http://bianet.org/bianet/militarizm
     - [Vicdani Ret Derneği](http://vicdaniret.org/)
 
-#### Engelli hakları
+### Engelli Hakları
 - Kaynaklar
     - [Türkiye'de engelli hakları](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_engelli_haklar%C4%B1)
     - http://www.engelliler.biz
 
-#### Azınlıklar
-
-#### Sağlık
-
-#### Genel
+### Genel
 -  Veri Kaynakları
     - https://tr.wikipedia.org/
     - https://www.wikidata.org
@@ -233,13 +229,15 @@ Konulara göre bildiğiniz veri kaynakları ya da önerilerinizi **workshop@grap
     - http://data.worldbank.org
     - http://bbcnewslabs.co.uk/projects/
 
-## Yayın platformlarından veri çıkarma
+<a name="yayin-platformlari"></a>
 
-Yaygın kullanılan yayın platformlarında oluşturulan içerikleri haritalandırmak üzere çıkararak yapısal veriye dönüştürme. Pluginler, APIlerden haritaya çeviren uygulamalar, canonical scrape uygulamaları, kütüphaneler geliştirilebilir.
+### Yayın platformlarından veri çıkarma
+
+Yaygın kullanılan yayın platformlarında oluşturulan içerikleri haritalandırmak üzere çıkararak yapısal veriye dönüştürme. Pluginler, RSSlerden ve APIlerden haritaya çeviren uygulamalar, canonical scrape uygulamaları, kütüphaneler geliştirilebilir.
 
 - [Wordpress Plugin Development](https://codex.wordpress.org/Writing_a_Plugin)
 - [Drupal API](https://www.drupal.org/developing/api)
-- RSS Beslemeleri
+- [RSS Beslemeleri](https://en.wikipedia.org/wiki/RSS)
 - [Twitter API](https://dev.twitter.com/overview/documentation)
 - [Facebook Social Graph API](https://developers.facebook.com/docs/graph-api)
 
@@ -247,10 +245,10 @@ Yaygın kullanılan yayın platformlarında oluşturulan içerikleri haritaland�
 
 ## Hackathon iletişim
 
-### Katılımcılar için koordinasyon
+#### Katılımcılar için koordinasyon
 - https://github.com/graphcommons/hackathons
 - https://graphcommons.com
 - Graph Commons Slack grubu
 
-### Genel iletişim
+#### Genel iletişim
 - https://graphcommons.com/contact
